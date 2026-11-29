@@ -2,6 +2,7 @@ import { useRouter } from 'expo-router';
 import { View } from 'react-native';
 import { useState } from 'react';
 import { useAppState, useDispatch } from '../../state/AppProvider';
+import { useReminder } from '../../features/settings/useReminder';
 import { BackButton, Button, Card, Pill, Screen, Text } from '../../ui';
 
 export default function SettingsScreen() {
@@ -10,6 +11,7 @@ export default function SettingsScreen() {
   const theme = useAppState((s) => s.theme);
   const profile = useAppState((s) => s.profile);
   const [confirm, setConfirm] = useState(false);
+  const rem = useReminder();
   return (
     <Screen>
       <BackButton label="‹ Hôm nay" />
@@ -25,6 +27,19 @@ export default function SettingsScreen() {
             <Button key={v} label={label} variant={theme === v ? 'primary' : 'secondary'} onPress={() => dispatch({ type: 'settings/set', theme: v })} />
           ))}
         </View>
+      </Card>
+      <Card>
+        <Text variant="h2">Nhắc học mỗi ngày</Text>
+        {rem.supported ? (
+          <>
+            <Button label={rem.pref.on ? `Đang bật lúc ${rem.pref.hour}:00. Bấm để tắt` : 'Bật nhắc học'} variant={rem.pref.on ? 'primary' : 'secondary'} onPress={rem.toggle} />
+            <View style={{ flexDirection: 'row', gap: 8 }}>
+              <Button label="Sớm hơn 1 giờ" onPress={() => rem.setHour(rem.pref.hour - 1)} />
+              <Button label="Muộn hơn 1 giờ" onPress={() => rem.setHour(rem.pref.hour + 1)} />
+            </View>
+            {rem.message ? <Text variant="small" muted>{rem.message}</Text> : null}
+          </>
+        ) : <Text muted>Nhắc học chỉ có trên bản cài trên điện thoại (Android/iOS).</Text>}
       </Card>
       <Card>
         <Text variant="h2">Dữ liệu</Text>
