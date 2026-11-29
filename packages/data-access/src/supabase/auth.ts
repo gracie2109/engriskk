@@ -40,3 +40,9 @@ export const onAuthChange = (client: LtClient, cb: (session: Session | null) => 
   const { data } = client.auth.onAuthStateChange((_event, session) => cb(session));
   return () => data.subscription.unsubscribe();
 };
+
+/** Asks the `delete-account` edge function to delete the signed-in user and all their rows. */
+export const deleteAccount = async (client: LtClient): Promise<AuthResult> => {
+  const { error } = await client.functions.invoke('delete-account', { method: 'POST' });
+  return error ? { ok: false, message: 'Chưa xóa được tài khoản. Kiểm tra mạng rồi thử lại.' } : { ok: true };
+};

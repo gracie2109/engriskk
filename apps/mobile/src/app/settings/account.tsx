@@ -1,3 +1,4 @@
+import { useRouter } from 'expo-router';
 import { TextInput, View } from 'react-native';
 import { useAccount } from '../../features/settings/useAccount';
 import { useTheme } from '../../theme/ThemeProvider';
@@ -6,6 +7,7 @@ import { BackButton, Button, Card, Screen, Text } from '../../ui';
 
 export default function AccountScreen() {
   const a = useAccount();
+  const router = useRouter();
   const { colors } = useTheme();
   const input = { borderWidth: 1, borderColor: colors.line, borderRadius: radius.md, padding: 12, color: colors.fg, fontFamily: font.regular, fontSize: 16, backgroundColor: colors.surface2, minHeight: 44 };
 
@@ -50,6 +52,7 @@ export default function AccountScreen() {
           {a.rejected > 0 ? <Text variant="small" style={{ color: colors.bad }}>{a.rejected} mục không đồng bộ được.</Text> : null}
           <Button label="Đồng bộ ngay" variant="primary" onPress={a.syncNow} disabled={a.busy} />
           <Button label="Đăng xuất (xóa dữ liệu trên máy này)" onPress={a.signOut} />
+          <Button label="Xóa tài khoản" variant="danger" onPress={() => router.push('/settings/delete-account')} />
         </Card>
       ) : (
         <Card>
