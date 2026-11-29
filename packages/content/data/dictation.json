@@ -1,0 +1,242 @@
+[
+  {
+    "id": "dict-0",
+    "level": "A2",
+    "text": "My name is Linh and I am a developer.",
+    "vi": "Tên mình là Linh và mình là lập trình viên."
+  },
+  {
+    "id": "dict-1",
+    "level": "A2",
+    "text": "I work in a small team.",
+    "vi": "Mình làm việc trong một nhóm nhỏ."
+  },
+  {
+    "id": "dict-2",
+    "level": "A2",
+    "text": "The meeting starts at nine o'clock.",
+    "vi": "Cuộc họp bắt đầu lúc chín giờ."
+  },
+  {
+    "id": "dict-3",
+    "level": "A2",
+    "text": "Please send me the file.",
+    "vi": "Làm ơn gửi mình tệp đó."
+  },
+  {
+    "id": "dict-4",
+    "level": "A2",
+    "text": "She is not in the office today.",
+    "vi": "Hôm nay cô ấy không có ở văn phòng."
+  },
+  {
+    "id": "dict-5",
+    "level": "A2",
+    "text": "We have lunch at noon.",
+    "vi": "Chúng tôi ăn trưa vào buổi trưa."
+  },
+  {
+    "id": "dict-6",
+    "level": "A2",
+    "text": "Can you help me with this bug?",
+    "vi": "Bạn giúp mình sửa lỗi này được không?"
+  },
+  {
+    "id": "dict-7",
+    "level": "A2",
+    "text": "The printer is on the second floor.",
+    "vi": "Máy in ở tầng hai."
+  },
+  {
+    "id": "dict-8",
+    "level": "A2",
+    "text": "He usually goes to work by motorbike.",
+    "vi": "Anh ấy thường đi làm bằng xe máy."
+  },
+  {
+    "id": "dict-9",
+    "level": "A2",
+    "text": "I am writing an email to my manager.",
+    "vi": "Mình đang viết email cho quản lý."
+  },
+  {
+    "id": "dict-10",
+    "level": "A2",
+    "text": "The shop closes at ten p.m.",
+    "vi": "Cửa hàng đóng cửa lúc mười giờ tối."
+  },
+  {
+    "id": "dict-11",
+    "level": "A2",
+    "text": "Where is the meeting room?",
+    "vi": "Phòng họp ở đâu?"
+  },
+  {
+    "id": "dict-12",
+    "level": "A2",
+    "text": "They are waiting for the bus.",
+    "vi": "Họ đang đợi xe buýt."
+  },
+  {
+    "id": "dict-13",
+    "level": "A2",
+    "text": "I need a new laptop for work.",
+    "vi": "Mình cần một chiếc laptop mới cho công việc."
+  },
+  {
+    "id": "dict-14",
+    "level": "A2",
+    "text": "Our team is very busy this week.",
+    "vi": "Tuần này nhóm chúng mình rất bận."
+  },
+  {
+    "id": "dict-15",
+    "level": "A2",
+    "text": "Please turn off the lights.",
+    "vi": "Làm ơn tắt đèn."
+  },
+  {
+    "id": "dict-16",
+    "level": "A2",
+    "text": "Yesterday I fixed three bugs.",
+    "vi": "Hôm qua mình đã sửa ba lỗi."
+  },
+  {
+    "id": "dict-17",
+    "level": "A2",
+    "text": "She called the customer this morning.",
+    "vi": "Sáng nay cô ấy đã gọi cho khách hàng."
+  },
+  {
+    "id": "dict-18",
+    "level": "A2",
+    "text": "We finished the report on Friday.",
+    "vi": "Chúng tôi đã hoàn thành báo cáo vào thứ Sáu."
+  },
+  {
+    "id": "dict-19",
+    "level": "A2",
+    "text": "The train was late again.",
+    "vi": "Tàu lại bị trễ."
+  },
+  {
+    "id": "dict-20",
+    "level": "B1",
+    "text": "I have worked on this project for six months.",
+    "vi": "Mình đã làm dự án này được sáu tháng."
+  },
+  {
+    "id": "dict-21",
+    "level": "B1",
+    "text": "The deadline has been moved to next Monday.",
+    "vi": "Hạn chót đã được dời sang thứ Hai tuần sau."
+  },
+  {
+    "id": "dict-22",
+    "level": "B1",
+    "text": "Could you check the code before I submit it?",
+    "vi": "Bạn kiểm tra mã giúp mình trước khi mình nộp được không?"
+  },
+  {
+    "id": "dict-23",
+    "level": "B1",
+    "text": "The customer is going to visit our office tomorrow.",
+    "vi": "Ngày mai khách hàng sẽ đến văn phòng của chúng tôi."
+  },
+  {
+    "id": "dict-24",
+    "level": "B1",
+    "text": "If the test fails, we will fix it today.",
+    "vi": "Nếu bài kiểm thử thất bại, chúng ta sẽ sửa ngay hôm nay."
+  },
+  {
+    "id": "dict-25",
+    "level": "B1",
+    "text": "The new feature was released last week.",
+    "vi": "Tính năng mới đã được phát hành tuần trước."
+  },
+  {
+    "id": "dict-26",
+    "level": "B1",
+    "text": "I would like to book a table for six people.",
+    "vi": "Tôi muốn đặt bàn cho sáu người."
+  },
+  {
+    "id": "dict-27",
+    "level": "B1",
+    "text": "He apologized for missing the meeting.",
+    "vi": "Anh ấy xin lỗi vì đã bỏ lỡ cuộc họp."
+  },
+  {
+    "id": "dict-28",
+    "level": "B1",
+    "text": "We are looking forward to working with you.",
+    "vi": "Chúng tôi mong được làm việc với bạn."
+  },
+  {
+    "id": "dict-29",
+    "level": "B1",
+    "text": "The report must be finished by Thursday.",
+    "vi": "Báo cáo phải hoàn thành trước thứ Năm."
+  },
+  {
+    "id": "dict-30",
+    "level": "B1",
+    "text": "She said that the server had been down all morning.",
+    "vi": "Cô ấy nói máy chủ đã hỏng suốt buổi sáng."
+  },
+  {
+    "id": "dict-31",
+    "level": "B1",
+    "text": "Although the task was difficult, we completed it on time.",
+    "vi": "Dù nhiệm vụ khó, chúng tôi vẫn hoàn thành đúng hạn."
+  },
+  {
+    "id": "dict-32",
+    "level": "B1",
+    "text": "Please let me know if you have any questions.",
+    "vi": "Nếu có câu hỏi nào, hãy cho mình biết."
+  },
+  {
+    "id": "dict-33",
+    "level": "B1",
+    "text": "The manager who interviewed me was very friendly.",
+    "vi": "Người quản lý đã phỏng vấn mình rất thân thiện."
+  },
+  {
+    "id": "dict-34",
+    "level": "B1",
+    "text": "I am not sure whether the file was sent.",
+    "vi": "Mình không chắc tệp đã được gửi chưa."
+  },
+  {
+    "id": "dict-35",
+    "level": "B1",
+    "text": "Our budget is smaller than last year.",
+    "vi": "Ngân sách của chúng ta nhỏ hơn năm ngoái."
+  },
+  {
+    "id": "dict-36",
+    "level": "B1",
+    "text": "He suggested postponing the launch until next month.",
+    "vi": "Anh ấy đề nghị hoãn ra mắt đến tháng sau."
+  },
+  {
+    "id": "dict-37",
+    "level": "B1",
+    "text": "The package should arrive within three working days.",
+    "vi": "Gói hàng sẽ đến trong vòng ba ngày làm việc."
+  },
+  {
+    "id": "dict-38",
+    "level": "B1",
+    "text": "Thank you for your patience while we solve the problem.",
+    "vi": "Cảm ơn bạn đã kiên nhẫn trong lúc chúng tôi giải quyết vấn đề."
+  },
+  {
+    "id": "dict-39",
+    "level": "B1",
+    "text": "I will send you the updated schedule as soon as possible.",
+    "vi": "Mình sẽ gửi bạn lịch trình cập nhật sớm nhất có thể."
+  }
+]

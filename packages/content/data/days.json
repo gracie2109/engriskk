@@ -1,0 +1,902 @@
+[
+  {
+    "n": 1,
+    "week": 1,
+    "phase": 1,
+    "grammar": "To be (am/is/are)",
+    "listening": "BC A2: Four conversations",
+    "reading": "Đọc 5 câu tự giới thiệu mẫu",
+    "speaking": "Tự giới thiệu 30 giây",
+    "sunday": false
+  },
+  {
+    "n": 2,
+    "week": 1,
+    "phase": 1,
+    "grammar": "Hiện tại đơn: khẳng định",
+    "listening": "BC A2: 1 bài + chép 10 câu",
+    "reading": "Đọc mô tả công việc ngắn",
+    "speaking": "Nói về công việc hằng ngày",
+    "sunday": false
+  },
+  {
+    "n": 3,
+    "week": 1,
+    "phase": 1,
+    "grammar": "Hiện tại đơn: phủ định, câu hỏi (do/does)",
+    "listening": "BC A2: 1 bài + chép 10 câu",
+    "reading": "Đọc email ngắn",
+    "speaking": "Hỏi-đáp về thói quen",
+    "sunday": false
+  },
+  {
+    "n": 4,
+    "week": 1,
+    "phase": 1,
+    "grammar": "Cấu trúc câu S-V-O, S-V-C",
+    "listening": "ELLLO A2: 1 bài + chép",
+    "reading": "Tách S/V/O 10 câu",
+    "speaking": "Mô tả công ty",
+    "sunday": false
+  },
+  {
+    "n": 5,
+    "week": 1,
+    "phase": 1,
+    "grammar": "4 từ loại: danh/động/tính/trạng từ",
+    "listening": "ELLLO A2: 1 bài + chép",
+    "reading": "Gạch chân từ loại 1 đoạn",
+    "speaking": "Mô tả đồng nghiệp",
+    "sunday": false
+  },
+  {
+    "n": 6,
+    "week": 1,
+    "phase": 1,
+    "grammar": "Đại từ, tính từ sở hữu",
+    "listening": "BC A2: 1 bài + chép",
+    "reading": "Đọc thông báo văn phòng",
+    "speaking": "Tự giới thiệu 1 phút + ghi âm",
+    "sunday": false
+  },
+  {
+    "n": 7,
+    "week": 1,
+    "phase": 1,
+    "grammar": "Ôn tuần + làm lại Phần B, C bài kiểm tra đầu vào (mốc gốc)",
+    "listening": "",
+    "reading": "",
+    "speaking": "",
+    "sunday": true
+  },
+  {
+    "n": 8,
+    "week": 2,
+    "phase": 1,
+    "grammar": "Hiện tại tiếp diễn",
+    "listening": "BC A2: 1 bài + chép",
+    "reading": "Đọc tin nhắn Slack mẫu",
+    "speaking": "Đang làm gì ở công ty",
+    "sunday": false
+  },
+  {
+    "n": 9,
+    "week": 2,
+    "phase": 1,
+    "grammar": "Hiện tại đơn vs tiếp diễn",
+    "listening": "ELLLO: 1 bài + chép",
+    "reading": "Đọc lịch làm việc",
+    "speaking": "Mô tả tuần này",
+    "sunday": false
+  },
+  {
+    "n": 10,
+    "week": 2,
+    "phase": 1,
+    "grammar": "Quá khứ đơn: động từ có quy tắc",
+    "listening": "BC A2: 1 bài + chép",
+    "reading": "Đọc báo cáo ngắn",
+    "speaking": "Kể hôm qua",
+    "sunday": false
+  },
+  {
+    "n": 11,
+    "week": 2,
+    "phase": 1,
+    "grammar": "Quá khứ đơn: 50 động từ bất quy tắc thông dụng",
+    "listening": "ELLLO: 1 bài + chép",
+    "reading": "Đọc câu chuyện ngắn",
+    "speaking": "Kể cuối tuần trước",
+    "sunday": false
+  },
+  {
+    "n": 12,
+    "week": 2,
+    "phase": 1,
+    "grammar": "Câu hỏi Wh- (what/when/where/who/why/how)",
+    "listening": "Nghe nhận biết từ để hỏi",
+    "reading": "Đọc FAQ ngắn",
+    "speaking": "Đặt 10 câu hỏi Wh-",
+    "sunday": false
+  },
+  {
+    "n": 13,
+    "week": 2,
+    "phase": 1,
+    "grammar": "Câu hỏi Yes/No, câu hỏi đuôi cơ bản",
+    "listening": "BC A2: 1 bài + chép",
+    "reading": "Đọc thư mời họp",
+    "speaking": "Kể dự án gần nhất",
+    "sunday": false
+  },
+  {
+    "n": 14,
+    "week": 2,
+    "phase": 1,
+    "grammar": "Ôn tuần + kiểm tra mini (30 câu ngữ pháp + 50 từ)",
+    "listening": "",
+    "reading": "",
+    "speaking": "",
+    "sunday": true
+  },
+  {
+    "n": 15,
+    "week": 3,
+    "phase": 1,
+    "grammar": "Hiện tại hoàn thành: cấu trúc",
+    "listening": "BC A2: 1 bài + chép",
+    "reading": "Đọc changelog",
+    "speaking": "Đã làm được gì tuần này",
+    "sunday": false
+  },
+  {
+    "n": 16,
+    "week": 3,
+    "phase": 1,
+    "grammar": "Hiện tại hoàn thành vs quá khứ đơn",
+    "listening": "ELLLO: 1 bài + chép",
+    "reading": "Đọc email cập nhật",
+    "speaking": "Kinh nghiệm làm việc",
+    "sunday": false
+  },
+  {
+    "n": 17,
+    "week": 3,
+    "phase": 1,
+    "grammar": "Tương lai: will vs be going to",
+    "listening": "BC B1: 1 bài + chép",
+    "reading": "Đọc kế hoạch dự án",
+    "speaking": "Kế hoạch tuần sau",
+    "sunday": false
+  },
+  {
+    "n": 18,
+    "week": 3,
+    "phase": 1,
+    "grammar": "Modal: can, could, should, must, have to",
+    "listening": "Nghe số, giờ, ngày tháng",
+    "reading": "Đọc nội quy",
+    "speaking": "Xin phép, đề nghị",
+    "sunday": false
+  },
+  {
+    "n": 19,
+    "week": 3,
+    "phase": 1,
+    "grammar": "Modal: may, might, would (lịch sự)",
+    "listening": "ELLLO: 1 bài + chép",
+    "reading": "Đọc thông báo bảo trì",
+    "speaking": "Đề nghị lịch sự trong họp",
+    "sunday": false
+  },
+  {
+    "n": 20,
+    "week": 3,
+    "phase": 1,
+    "grammar": "Ôn các thì",
+    "listening": "BC B1: 1 bài + chép",
+    "reading": "Đọc 1 đoạn hỗn hợp thì",
+    "speaking": "Stand-up 3 câu + ghi âm",
+    "sunday": false
+  },
+  {
+    "n": 21,
+    "week": 3,
+    "phase": 1,
+    "grammar": "Ôn tuần + kiểm tra mini",
+    "listening": "",
+    "reading": "",
+    "speaking": "",
+    "sunday": true
+  },
+  {
+    "n": 22,
+    "week": 4,
+    "phase": 1,
+    "grammar": "Danh từ đếm được / không đếm được",
+    "listening": "TOEIC Part 1: làm quen 10 tranh",
+    "reading": "Đọc biểu mẫu",
+    "speaking": "Mô tả văn phòng",
+    "sunday": false
+  },
+  {
+    "n": 23,
+    "week": 4,
+    "phase": 1,
+    "grammar": "Mạo từ a/an/the",
+    "listening": "TOEIC Part 1: 10 tranh",
+    "reading": "Đọc quảng cáo ngắn",
+    "speaking": "Mô tả bàn làm việc",
+    "sunday": false
+  },
+  {
+    "n": 24,
+    "week": 4,
+    "phase": 1,
+    "grammar": "Lượng từ: some/any/much/many/a few/a little",
+    "listening": "TOEIC Part 2: 15 câu",
+    "reading": "Đọc hóa đơn",
+    "speaking": "Mua sắm, hỏi giá",
+    "sunday": false
+  },
+  {
+    "n": 25,
+    "week": 4,
+    "phase": 1,
+    "grammar": "Giới từ thời gian: in/on/at, by, until",
+    "listening": "TOEIC Part 2: 15 câu",
+    "reading": "Đọc lịch sự kiện",
+    "speaking": "Hẹn lịch họp",
+    "sunday": false
+  },
+  {
+    "n": 26,
+    "week": 4,
+    "phase": 1,
+    "grammar": "Giới từ nơi chốn và chuyển động",
+    "listening": "TOEIC Part 1-2: 20 câu",
+    "reading": "Đọc chỉ đường",
+    "speaking": "Chỉ đường đến công ty",
+    "sunday": false
+  },
+  {
+    "n": 27,
+    "week": 4,
+    "phase": 1,
+    "grammar": "Ôn tuần 1-4",
+    "listening": "Part 1-2: 25 câu",
+    "reading": "Đọc 2 đoạn ngắn",
+    "speaking": "Mô tả nơi làm việc 1 phút + ghi âm",
+    "sunday": false
+  },
+  {
+    "n": 28,
+    "week": 4,
+    "phase": 1,
+    "grammar": "**THI THỬ 1** (nửa đề: Part 1-2, Part 5-6) + chữa",
+    "listening": "",
+    "reading": "",
+    "speaking": "",
+    "sunday": true
+  },
+  {
+    "n": 29,
+    "week": 5,
+    "phase": 2,
+    "grammar": "Word form: hậu tố danh từ (-tion, -ment, -ness, -er)",
+    "listening": "Part 1: 10 tranh",
+    "reading": "Part 5: 15 câu từ loại",
+    "speaking": "Mô tả tranh",
+    "sunday": false
+  },
+  {
+    "n": 30,
+    "week": 5,
+    "phase": 2,
+    "grammar": "Word form: hậu tố tính từ (-ive, -able, -ful, -al)",
+    "listening": "Part 2: 20 câu",
+    "reading": "Part 5: 15 câu từ loại",
+    "speaking": "Mô tả tranh",
+    "sunday": false
+  },
+  {
+    "n": 31,
+    "week": 5,
+    "phase": 2,
+    "grammar": "Word form: trạng từ (-ly) và vị trí",
+    "listening": "Part 1-2: 20 câu",
+    "reading": "Part 5: 20 câu từ loại",
+    "speaking": "Mô tả tranh có người",
+    "sunday": false
+  },
+  {
+    "n": 32,
+    "week": 5,
+    "phase": 2,
+    "grammar": "Word form: động từ (-ize, -en, -ify)",
+    "listening": "Part 3 làm quen: 2 đoạn",
+    "reading": "Part 5: 20 câu",
+    "speaking": "Mô tả 1 ngày làm việc",
+    "sunday": false
+  },
+  {
+    "n": 33,
+    "week": 5,
+    "phase": 2,
+    "grammar": "Vị trí từ loại trong câu (trước/sau danh từ)",
+    "listening": "Part 3: 2 đoạn + đọc transcript",
+    "reading": "Part 5: 20 câu",
+    "speaking": "Mô tả tranh 45 giây",
+    "sunday": false
+  },
+  {
+    "n": 34,
+    "week": 5,
+    "phase": 2,
+    "grammar": "Ôn từ loại",
+    "listening": "Part 1-3: 25 câu",
+    "reading": "Part 5: 30 câu bấm giờ 15 phút",
+    "speaking": "Mô tả 3 tranh + ghi âm",
+    "sunday": false
+  },
+  {
+    "n": 35,
+    "week": 5,
+    "phase": 2,
+    "grammar": "Ôn từ loại + kiểm tra 40 câu Part 5",
+    "listening": "",
+    "reading": "",
+    "speaking": "",
+    "sunday": true
+  },
+  {
+    "n": 36,
+    "week": 6,
+    "phase": 2,
+    "grammar": "So sánh hơn, so sánh nhất",
+    "listening": "Part 2: 20 câu",
+    "reading": "Part 5: 20 câu",
+    "speaking": "Mô tả bug",
+    "sunday": false
+  },
+  {
+    "n": 37,
+    "week": 6,
+    "phase": 2,
+    "grammar": "Tính từ vs trạng từ",
+    "listening": "Part 3: 3 đoạn",
+    "reading": "Part 5: 20 câu",
+    "speaking": "So sánh 2 framework",
+    "sunday": false
+  },
+  {
+    "n": 38,
+    "week": 6,
+    "phase": 2,
+    "grammar": "V-ing vs to V (enjoy doing, want to do)",
+    "listening": "Part 3: 3 đoạn",
+    "reading": "Part 5: 20 câu",
+    "speaking": "Sở thích và mục tiêu",
+    "sunday": false
+  },
+  {
+    "n": 39,
+    "week": 6,
+    "phase": 2,
+    "grammar": "Động từ + giới từ thường gặp",
+    "listening": "Part 4 làm quen: 2 bài",
+    "reading": "Đọc Part 7: 1 đoạn đơn",
+    "speaking": "Giải thích nguyên nhân bug",
+    "sunday": false
+  },
+  {
+    "n": 40,
+    "week": 6,
+    "phase": 2,
+    "grammar": "Đại từ phản thân, đại từ bất định",
+    "listening": "Part 3-4: 4 đoạn",
+    "reading": "Part 6: 1 đoạn",
+    "speaking": "Mô tả bug + cách sửa",
+    "sunday": false
+  },
+  {
+    "n": 41,
+    "week": 6,
+    "phase": 2,
+    "grammar": "Ôn tuần 6",
+    "listening": "Part 1-4 mini: 30 câu",
+    "reading": "Part 5: 30 câu bấm giờ",
+    "speaking": "Mô tả bug 1 phút + ghi âm",
+    "sunday": false
+  },
+  {
+    "n": 42,
+    "week": 6,
+    "phase": 2,
+    "grammar": "Ôn tuần + kiểm tra mini",
+    "listening": "",
+    "reading": "",
+    "speaking": "",
+    "sunday": true
+  },
+  {
+    "n": 43,
+    "week": 7,
+    "phase": 2,
+    "grammar": "Bị động: hiện tại đơn, quá khứ đơn",
+    "listening": "Part 2: 20 câu",
+    "reading": "Part 5: 20 câu",
+    "speaking": "Đồng ý / không đồng ý",
+    "sunday": false
+  },
+  {
+    "n": 44,
+    "week": 7,
+    "phase": 2,
+    "grammar": "Bị động: các thì khác + modal",
+    "listening": "Part 3: 3 đoạn",
+    "reading": "Part 7: 2 đoạn đơn",
+    "speaking": "Đưa ý kiến trong họp",
+    "sunday": false
+  },
+  {
+    "n": 45,
+    "week": 7,
+    "phase": 2,
+    "grammar": "Liên từ: and/but/or/so, because/although",
+    "listening": "Part 3: 3 đoạn",
+    "reading": "Part 5: 20 câu",
+    "speaking": "Ngắt lời lịch sự",
+    "sunday": false
+  },
+  {
+    "n": 46,
+    "week": 7,
+    "phase": 2,
+    "grammar": "Because vs because of, although vs despite",
+    "listening": "Part 4: 3 bài",
+    "reading": "Part 7: 2 đoạn",
+    "speaking": "Hỏi lại khi không hiểu",
+    "sunday": false
+  },
+  {
+    "n": 47,
+    "week": 7,
+    "phase": 2,
+    "grammar": "Trạng từ nối: however, therefore, moreover",
+    "listening": "Part 4: 3 bài",
+    "reading": "Part 6: 2 đoạn",
+    "speaking": "Tóm tắt cuộc họp",
+    "sunday": false
+  },
+  {
+    "n": 48,
+    "week": 7,
+    "phase": 2,
+    "grammar": "Ôn tuần 7",
+    "listening": "Part 1-4 mini: 30 câu",
+    "reading": "Part 5+6 bấm giờ",
+    "speaking": "Họp giả lập 2 phút + ghi âm",
+    "sunday": false
+  },
+  {
+    "n": 49,
+    "week": 7,
+    "phase": 2,
+    "grammar": "Ôn tuần + kiểm tra mini",
+    "listening": "",
+    "reading": "",
+    "speaking": "",
+    "sunday": true
+  },
+  {
+    "n": 50,
+    "week": 8,
+    "phase": 2,
+    "grammar": "Mệnh đề quan hệ: who, which, that",
+    "listening": "Part 3: 3 đoạn",
+    "reading": "Part 6: 2 đoạn",
+    "speaking": "Trình bày tính năng",
+    "sunday": false
+  },
+  {
+    "n": 51,
+    "week": 8,
+    "phase": 2,
+    "grammar": "Mệnh đề quan hệ: whose, where, rút gọn",
+    "listening": "Part 4: 3 bài",
+    "reading": "Part 7: 2 đoạn",
+    "speaking": "Trình bày tính năng",
+    "sunday": false
+  },
+  {
+    "n": 52,
+    "week": 8,
+    "phase": 2,
+    "grammar": "Đại từ quan hệ trong Part 5",
+    "listening": "Part 3: 3 đoạn",
+    "reading": "Part 5: 30 câu",
+    "speaking": "Giải thích kiến trúc đơn giản",
+    "sunday": false
+  },
+  {
+    "n": 53,
+    "week": 8,
+    "phase": 2,
+    "grammar": "Ôn từ loại + bị động",
+    "listening": "Part 4: 3 bài",
+    "reading": "Part 7: 1 đoạn kép",
+    "speaking": "Demo sản phẩm",
+    "sunday": false
+  },
+  {
+    "n": 54,
+    "week": 8,
+    "phase": 2,
+    "grammar": "Ôn liên từ + giới từ",
+    "listening": "Part 2: 25 câu",
+    "reading": "Part 6: 3 đoạn",
+    "speaking": "Trả lời câu hỏi sau demo",
+    "sunday": false
+  },
+  {
+    "n": 55,
+    "week": 8,
+    "phase": 2,
+    "grammar": "Ôn sổ lỗi, chuẩn bị thi thử",
+    "listening": "Part 1-4: 1 bộ ngắn",
+    "reading": "Part 7: 2 đoạn",
+    "speaking": "Trình bày tính năng 1 phút + ghi âm",
+    "sunday": false
+  },
+  {
+    "n": 56,
+    "week": 8,
+    "phase": 2,
+    "grammar": "**THI THỬ 2** (full đề 2 giờ) + chữa",
+    "listening": "",
+    "reading": "",
+    "speaking": "",
+    "sunday": true
+  },
+  {
+    "n": 57,
+    "week": 9,
+    "phase": 2,
+    "grammar": "Câu điều kiện loại 1",
+    "listening": "Part 3: 4 đoạn",
+    "reading": "Part 7: đoạn kép",
+    "speaking": "Phỏng vấn: giới thiệu bản thân",
+    "sunday": false
+  },
+  {
+    "n": 58,
+    "week": 9,
+    "phase": 2,
+    "grammar": "Câu điều kiện loại 2",
+    "listening": "Part 4: 4 bài",
+    "reading": "Part 7: đoạn kép",
+    "speaking": "Phỏng vấn: điểm mạnh/yếu",
+    "sunday": false
+  },
+  {
+    "n": 59,
+    "week": 9,
+    "phase": 2,
+    "grammar": "Phân từ: -ing vs -ed (interesting/interested)",
+    "listening": "Part 3: 4 đoạn",
+    "reading": "Part 5: 30 câu",
+    "speaking": "Phỏng vấn: kể dự án",
+    "sunday": false
+  },
+  {
+    "n": 60,
+    "week": 9,
+    "phase": 2,
+    "grammar": "Đảo ngữ cơ bản + cặp liên từ (both…and, either…or)",
+    "listening": "Part 4: 4 bài",
+    "reading": "Part 7: đoạn ba",
+    "speaking": "Phỏng vấn: xử lý xung đột",
+    "sunday": false
+  },
+  {
+    "n": 61,
+    "week": 9,
+    "phase": 2,
+    "grammar": "Câu so sánh nâng cao, as…as",
+    "listening": "Part 2: 25 câu",
+    "reading": "Part 6: 3 đoạn",
+    "speaking": "Phỏng vấn: hỏi lại nhà tuyển dụng",
+    "sunday": false
+  },
+  {
+    "n": 62,
+    "week": 9,
+    "phase": 2,
+    "grammar": "Ôn tuần 9",
+    "listening": "Part 1-4 mini",
+    "reading": "Part 5-7 mini bấm giờ",
+    "speaking": "Phỏng vấn giả lập 3 phút + ghi âm",
+    "sunday": false
+  },
+  {
+    "n": 63,
+    "week": 9,
+    "phase": 2,
+    "grammar": "Ôn tuần + kiểm tra mini",
+    "listening": "",
+    "reading": "",
+    "speaking": "",
+    "sunday": true
+  },
+  {
+    "n": 64,
+    "week": 10,
+    "phase": 3,
+    "grammar": "Sổ lỗi: nhóm lỗi nhiều nhất #1",
+    "listening": "Part 3: 4 đoạn",
+    "reading": "Part 7: 3 đoạn bấm giờ",
+    "speaking": "Shadowing Part 3",
+    "sunday": false
+  },
+  {
+    "n": 65,
+    "week": 10,
+    "phase": 3,
+    "grammar": "Sổ lỗi: nhóm lỗi #2",
+    "listening": "Part 4: 4 bài",
+    "reading": "Part 5: 30 câu",
+    "speaking": "Shadowing Part 4",
+    "sunday": false
+  },
+  {
+    "n": 66,
+    "week": 10,
+    "phase": 3,
+    "grammar": "Ôn giới từ",
+    "listening": "Part 2: 25 câu",
+    "reading": "Part 7: 3 đoạn",
+    "speaking": "Nói về mục tiêu nghề nghiệp",
+    "sunday": false
+  },
+  {
+    "n": 67,
+    "week": 10,
+    "phase": 3,
+    "grammar": "Ôn liên từ",
+    "listening": "Part 3-4: 6 đoạn",
+    "reading": "Part 6: 4 đoạn",
+    "speaking": "Stand-up + bug",
+    "sunday": false
+  },
+  {
+    "n": 68,
+    "week": 10,
+    "phase": 3,
+    "grammar": "Ôn thì + bị động",
+    "listening": "Part 1-2: 30 câu",
+    "reading": "Part 7: đoạn kép",
+    "speaking": "Tự giới thiệu (so với ngày 1)",
+    "sunday": false
+  },
+  {
+    "n": 69,
+    "week": 10,
+    "phase": 3,
+    "grammar": "Chuẩn bị thi thử",
+    "listening": "Part 3-4 nhẹ",
+    "reading": "Part 5: 30 câu",
+    "speaking": "Ghi âm tự do 2 phút",
+    "sunday": false
+  },
+  {
+    "n": 70,
+    "week": 10,
+    "phase": 3,
+    "grammar": "**THI THỬ 3** (full đề) + chữa",
+    "listening": "",
+    "reading": "",
+    "speaking": "",
+    "sunday": true
+  },
+  {
+    "n": 71,
+    "week": 11,
+    "phase": 3,
+    "grammar": "Sổ lỗi: nhóm lỗi sau thi thử 3",
+    "listening": "Part 3-4: 6 đoạn",
+    "reading": "Part 7: 3 đoạn",
+    "speaking": "Shadowing",
+    "sunday": false
+  },
+  {
+    "n": 72,
+    "week": 11,
+    "phase": 3,
+    "grammar": "Ôn từ loại",
+    "listening": "Part 2: 25 câu",
+    "reading": "Part 5: 30 câu",
+    "speaking": "Kể kế hoạch Tết",
+    "sunday": false
+  },
+  {
+    "n": 73,
+    "week": 11,
+    "phase": 3,
+    "grammar": "Ôn mệnh đề quan hệ",
+    "listening": "Part 3: 4 đoạn",
+    "reading": "Part 7: đoạn kép",
+    "speaking": "Shadowing",
+    "sunday": false
+  },
+  {
+    "n": 74,
+    "week": 11,
+    "phase": 3,
+    "grammar": "(Tết) Bản 60 phút",
+    "listening": "Nghe BBC nhẹ",
+    "reading": "—",
+    "speaking": "Shadowing 15'",
+    "sunday": false
+  },
+  {
+    "n": 75,
+    "week": 11,
+    "phase": 3,
+    "grammar": "(Tết) Bản 60 phút",
+    "listening": "Nghe BBC nhẹ",
+    "reading": "—",
+    "speaking": "Shadowing 15'",
+    "sunday": false
+  },
+  {
+    "n": 76,
+    "week": 11,
+    "phase": 3,
+    "grammar": "(Tết) Bản 60 phút",
+    "listening": "Nghe BBC nhẹ",
+    "reading": "—",
+    "speaking": "Kể về Tết 1 phút + ghi âm",
+    "sunday": false
+  },
+  {
+    "n": 77,
+    "week": 11,
+    "phase": 3,
+    "grammar": "(Mùng 2 Tết) Anki 20' hoặc nghỉ",
+    "listening": "",
+    "reading": "",
+    "speaking": "",
+    "sunday": true
+  },
+  {
+    "n": 78,
+    "week": 12,
+    "phase": 3,
+    "grammar": "(Tết) Bản 60 phút",
+    "listening": "Nghe nhẹ",
+    "reading": "—",
+    "speaking": "Shadowing 15'",
+    "sunday": false
+  },
+  {
+    "n": 79,
+    "week": 12,
+    "phase": 3,
+    "grammar": "(Tết) Bản 60 phút",
+    "listening": "Nghe nhẹ",
+    "reading": "—",
+    "speaking": "Shadowing 15'",
+    "sunday": false
+  },
+  {
+    "n": 80,
+    "week": 12,
+    "phase": 3,
+    "grammar": "Sổ lỗi: lỗi lặp lại",
+    "listening": "Part 3-4: 6 đoạn",
+    "reading": "Part 7: bấm giờ 3 đoạn",
+    "speaking": "Shadowing Part 4",
+    "sunday": false
+  },
+  {
+    "n": 81,
+    "week": 12,
+    "phase": 3,
+    "grammar": "Ôn Part 5 tổng hợp",
+    "listening": "Part 2: 25 câu",
+    "reading": "Part 5: 30 câu bấm giờ 10'",
+    "speaking": "Stand-up",
+    "sunday": false
+  },
+  {
+    "n": 82,
+    "week": 12,
+    "phase": 3,
+    "grammar": "Chiến lược thời gian Part 7",
+    "listening": "Part 3: 6 đoạn",
+    "reading": "Part 7: 1 bộ 10 phút",
+    "speaking": "Mô tả bug",
+    "sunday": false
+  },
+  {
+    "n": 83,
+    "week": 12,
+    "phase": 3,
+    "grammar": "Chuẩn bị thi thử",
+    "listening": "Part 1-2 nhẹ",
+    "reading": "Part 6: 3 đoạn",
+    "speaking": "Trình bày tính năng",
+    "sunday": false
+  },
+  {
+    "n": 84,
+    "week": 12,
+    "phase": 3,
+    "grammar": "**THI THỬ 4** (full đề) + chữa",
+    "listening": "",
+    "reading": "",
+    "speaking": "",
+    "sunday": true
+  },
+  {
+    "n": 85,
+    "week": 13,
+    "phase": 3,
+    "grammar": "Sổ lỗi: lỗi sau thi thử 4",
+    "listening": "Part 3-4: 6 đoạn",
+    "reading": "Part 7: 3 đoạn",
+    "speaking": "Phỏng vấn giả lập",
+    "sunday": false
+  },
+  {
+    "n": 86,
+    "week": 13,
+    "phase": 3,
+    "grammar": "Ôn 50 câu Part 5 sai nhiều nhất",
+    "listening": "Part 2: 25 câu",
+    "reading": "Part 5: 30 câu",
+    "speaking": "Shadowing",
+    "sunday": false
+  },
+  {
+    "n": 87,
+    "week": 13,
+    "phase": 3,
+    "grammar": "Ôn từ vựng: thẻ hay quên",
+    "listening": "Part 3-4: 6 đoạn",
+    "reading": "Part 6+7",
+    "speaking": "Stand-up + bug",
+    "sunday": false
+  },
+  {
+    "n": 88,
+    "week": 13,
+    "phase": 3,
+    "grammar": "Ôn nhẹ toàn bộ",
+    "listening": "Part 1-4 mini",
+    "reading": "Part 5-7 mini",
+    "speaking": "Ghi âm cuối kỳ: tự giới thiệu + công việc",
+    "sunday": false
+  },
+  {
+    "n": 89,
+    "week": 13,
+    "phase": 3,
+    "grammar": "Nghỉ nhẹ: chỉ Anki 20' + nghe 20'",
+    "listening": "—",
+    "reading": "—",
+    "speaking": "—",
+    "sunday": false
+  },
+  {
+    "n": 90,
+    "week": 13,
+    "phase": 3,
+    "grammar": "**THI THỬ CUỐI (full đề, 2 giờ)** + chữa",
+    "listening": "—",
+    "reading": "—",
+    "speaking": "So sánh ghi âm ngày 1 vs ngày 88",
+    "sunday": false
+  }
+]

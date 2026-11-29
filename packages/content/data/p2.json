@@ -1,0 +1,167 @@
+[
+  {
+    "id": "p2-0",
+    "prompt": "Where is the printer?",
+    "options": [
+      "It's on the second floor.",
+      "Yes, it works well.",
+      "At two o'clock."
+    ],
+    "answer": 0,
+    "explanation": "'Where' hỏi nơi chốn nên đáp án chỉ vị trí."
+  },
+  {
+    "id": "p2-1",
+    "prompt": "When does the training start?",
+    "options": [
+      "At nine tomorrow.",
+      "In the main hall.",
+      "Mr. Lee will teach it."
+    ],
+    "answer": 0,
+    "explanation": "'When' hỏi thời gian."
+  },
+  {
+    "id": "p2-2",
+    "prompt": "Who is leading the project?",
+    "options": [
+      "Ms. Tran is.",
+      "Last month.",
+      "It's very long."
+    ],
+    "answer": 0,
+    "explanation": "'Who' hỏi người."
+  },
+  {
+    "id": "p2-3",
+    "prompt": "How long will the update take?",
+    "options": [
+      "About twenty minutes.",
+      "By email.",
+      "The new version."
+    ],
+    "answer": 0,
+    "explanation": "'How long' hỏi khoảng thời gian."
+  },
+  {
+    "id": "p2-4",
+    "prompt": "Why was the meeting postponed?",
+    "options": [
+      "Because the client is traveling.",
+      "In room 4.",
+      "Yes, I will attend."
+    ],
+    "answer": 0,
+    "explanation": "'Why' hỏi lý do nên chọn câu bắt đầu bằng 'Because'."
+  },
+  {
+    "id": "p2-5",
+    "prompt": "Could you send me the schedule?",
+    "options": [
+      "Sure, I'll do it now.",
+      "Two hours ago.",
+      "It was on the table."
+    ],
+    "answer": 0,
+    "explanation": "Lời nhờ vả lịch sự thường được đáp lại bằng sự đồng ý."
+  },
+  {
+    "id": "p2-6",
+    "prompt": "Do you want tea or coffee?",
+    "options": [
+      "Coffee, thanks.",
+      "Yes, please.",
+      "At the cafe."
+    ],
+    "answer": 0,
+    "explanation": "Câu hỏi lựa chọn 'or' cần chọn một trong hai."
+  },
+  {
+    "id": "p2-7",
+    "prompt": "Should we order lunch for the team?",
+    "options": [
+      "No, they brought their own.",
+      "At noon.",
+      "It's too heavy."
+    ],
+    "answer": 0,
+    "explanation": "Câu hỏi 'Should we' xin ý kiến; đáp án đưa ra quyết định hợp lý."
+  },
+  {
+    "id": "p2-8",
+    "prompt": "What time does the store close?",
+    "options": [
+      "At ten p.m.",
+      "It's near the bank.",
+      "Two dollars."
+    ],
+    "answer": 0,
+    "explanation": "'What time' hỏi giờ."
+  },
+  {
+    "id": "p2-9",
+    "prompt": "Isn't the deadline on Friday?",
+    "options": [
+      "No, it was moved to Monday.",
+      "Yes, a long road.",
+      "I like it."
+    ],
+    "answer": 0,
+    "explanation": "Câu hỏi xác nhận; đáp án phủ nhận và nêu thông tin đúng."
+  },
+  {
+    "id": "p2-10",
+    "prompt": "How much is the monthly fee?",
+    "options": [
+      "Thirty dollars.",
+      "Every month.",
+      "At the front desk."
+    ],
+    "answer": 0,
+    "explanation": "'How much' hỏi giá tiền."
+  },
+  {
+    "id": "p2-11",
+    "prompt": "Which desk is yours?",
+    "options": [
+      "The one by the window.",
+      "Yes, it is.",
+      "Next week."
+    ],
+    "answer": 0,
+    "explanation": "'Which' hỏi lựa chọn cụ thể."
+  },
+  {
+    "id": "p2-12",
+    "prompt": "Would you like to join us for dinner?",
+    "options": [
+      "I'd love to.",
+      "He joined last year.",
+      "It's a big table."
+    ],
+    "answer": 0,
+    "explanation": "Lời mời được đáp bằng chấp nhận hoặc từ chối lịch sự."
+  },
+  {
+    "id": "p2-13",
+    "prompt": "Where did you put the keys?",
+    "options": [
+      "In the top drawer.",
+      "Yes, they are.",
+      "Around six."
+    ],
+    "answer": 0,
+    "explanation": "'Where' hỏi vị trí."
+  },
+  {
+    "id": "p2-14",
+    "prompt": "Has the invoice been paid?",
+    "options": [
+      "Not yet, I'll check today.",
+      "A blue pen.",
+      "In the invoice room."
+    ],
+    "answer": 0,
+    "explanation": "Câu hỏi Yes/No về trạng thái; 'Not yet' là đáp án phù hợp."
+  }
+]

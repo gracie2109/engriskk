@@ -1,0 +1,174 @@
+[
+  {
+    "id": "p7-0",
+    "title": "Email",
+    "text": "Subject: Office maintenance\n\nDear staff,\n\nThe air conditioning system will be serviced on Saturday, December 5, from 8 a.m. to 2 p.m. The building will remain open, but the third floor may be warm. Please save your work before leaving on Friday and remove personal items from the windowsills.\n\nContact Ms. Hoa in Facilities at extension 214 with questions.\n\nThank you.",
+    "questions": [
+      {
+        "id": "p7-0-0",
+        "stem": "Why was the email written?",
+        "options": [
+          "To announce a service",
+          "To request a refund",
+          "To invite staff to a party",
+          "To report a bill"
+        ],
+        "answer": 0,
+        "explanation": "Email thông báo việc bảo trì điều hòa."
+      },
+      {
+        "id": "p7-0-1",
+        "stem": "What might happen on the third floor?",
+        "options": [
+          "It may be warm",
+          "It will be closed",
+          "It will be painted",
+          "It will be noisy"
+        ],
+        "answer": 0,
+        "explanation": "Bài viết nói 'the third floor may be warm'."
+      },
+      {
+        "id": "p7-0-2",
+        "stem": "Who can answer questions?",
+        "options": [
+          "Ms. Hoa",
+          "A manager",
+          "The landlord",
+          "Security"
+        ],
+        "answer": 0,
+        "explanation": "Liên hệ Ms. Hoa ở bộ phận Facilities."
+      }
+    ]
+  },
+  {
+    "id": "p7-1",
+    "title": "Notice",
+    "text": "RIVERSIDE GYM\n\nNew opening hours from January 4:\nMonday to Friday: 5:30 a.m. to 10:00 p.m.\nSaturday: 7:00 a.m. to 8:00 p.m.\nSunday: closed for cleaning.\n\nMembers who renew before December 20 receive one free personal training session. Please bring your member card to the front desk.",
+    "questions": [
+      {
+        "id": "p7-1-0",
+        "stem": "What is changing?",
+        "options": [
+          "Opening hours",
+          "Membership fee",
+          "The address",
+          "Trainer names"
+        ],
+        "answer": 0,
+        "explanation": "Thông báo giờ mở cửa mới."
+      },
+      {
+        "id": "p7-1-1",
+        "stem": "When is the gym closed?",
+        "options": [
+          "Sunday",
+          "Saturday",
+          "Monday",
+          "Friday"
+        ],
+        "answer": 0,
+        "explanation": "Chủ nhật đóng cửa để dọn dẹp."
+      },
+      {
+        "id": "p7-1-2",
+        "stem": "How can members get a free session?",
+        "options": [
+          "Renew before December 20",
+          "Bring a friend",
+          "Visit on Sunday",
+          "Show a coupon"
+        ],
+        "answer": 0,
+        "explanation": "Gia hạn trước ngày 20 tháng 12 được tặng buổi tập."
+      }
+    ]
+  },
+  {
+    "id": "p7-2",
+    "title": "Chat",
+    "text": "Minh (9:02): The test environment is down again.\nLan (9:05): I restarted it, but the database still isn't responding.\nMinh (9:07): Should we delay the demo?\nLan (9:10): Not yet. I'll ask the IT team to check it before 10. If it isn't fixed, we'll move the demo to the afternoon.",
+    "questions": [
+      {
+        "id": "p7-2-0",
+        "stem": "What problem are they discussing?",
+        "options": [
+          "A test environment is not working",
+          "A late invoice",
+          "A missing laptop",
+          "A new hire"
+        ],
+        "answer": 0,
+        "explanation": "Môi trường kiểm thử bị lỗi."
+      },
+      {
+        "id": "p7-2-1",
+        "stem": "What will Lan do?",
+        "options": [
+          "Ask the IT team for help",
+          "Restart the demo",
+          "Write a report",
+          "Call the client"
+        ],
+        "answer": 0,
+        "explanation": "Lan sẽ nhờ nhóm IT kiểm tra."
+      },
+      {
+        "id": "p7-2-2",
+        "stem": "What will happen if the problem is not fixed?",
+        "options": [
+          "The demo will move to the afternoon",
+          "The demo will be cancelled",
+          "The team will work overtime",
+          "Minh will resign"
+        ],
+        "answer": 0,
+        "explanation": "Nếu chưa sửa xong, demo dời sang buổi chiều."
+      }
+    ]
+  },
+  {
+    "id": "p7-3",
+    "title": "Job advertisement",
+    "text": "WANTED: Customer Support Assistant\n\nBrightline Software is hiring a part-time assistant to answer customer questions by email and chat.\n\nRequirements: good English, basic computer skills, availability on weekends. No experience necessary; training is provided.\n\nSend your CV to jobs@brightline.example by March 3.",
+    "questions": [
+      {
+        "id": "p7-3-0",
+        "stem": "What kind of position is advertised?",
+        "options": [
+          "A part-time support assistant",
+          "A full-time developer",
+          "A sales manager",
+          "An accountant"
+        ],
+        "answer": 0,
+        "explanation": "Công ty tuyển trợ lý hỗ trợ khách hàng bán thời gian."
+      },
+      {
+        "id": "p7-3-1",
+        "stem": "What is required?",
+        "options": [
+          "Availability on weekends",
+          "Five years of experience",
+          "A law degree",
+          "A driving license"
+        ],
+        "answer": 0,
+        "explanation": "Yêu cầu có thể làm việc vào cuối tuần."
+      },
+      {
+        "id": "p7-3-2",
+        "stem": "What should applicants send?",
+        "options": [
+          "A CV",
+          "A portfolio video",
+          "Reference letters",
+          "A phone number only"
+        ],
+        "answer": 0,
+        "explanation": "Ứng viên gửi CV qua email trước ngày 3 tháng 3."
+      }
+    ]
+  }
+]

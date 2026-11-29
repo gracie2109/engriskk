@@ -1,0 +1,30 @@
+{
+  "parts": {
+    "p2": "Part 2 · Hỏi đáp",
+    "p3": "Part 3 · Hội thoại",
+    "p5": "Part 5 · Ngữ pháp",
+    "p7": "Part 7 · Đọc hiểu"
+  },
+  "topics": {
+    "tobe": "To be",
+    "ps": "Hiện tại đơn",
+    "pc": "Hiện tại tiếp diễn",
+    "past": "Quá khứ đơn",
+    "perfect": "Hiện tại hoàn thành",
+    "future": "Tương lai",
+    "modal": "Động từ khuyết thiếu",
+    "count": "Danh từ đếm được",
+    "article": "Mạo từ",
+    "prep": "Giới từ",
+    "wordform": "Từ loại",
+    "comp": "So sánh",
+    "ger": "V-ing / to V",
+    "passive": "Bị động",
+    "conj": "Liên từ",
+    "rel": "Mệnh đề quan hệ",
+    "cond": "Câu điều kiện",
+    "resp": "Hỏi đáp",
+    "conv": "Hội thoại",
+    "read": "Đọc hiểu"
+  }
+}

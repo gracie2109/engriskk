@@ -19,5 +19,7 @@ jobs:
       - run: npm run lint
       - run: npm run typecheck
       - run: npm test
+      - run: npm run content:check
+      - run: node scripts/extract-content.mjs --check
       - run: npm run check:react
       - run: npm run check:pages
