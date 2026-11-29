@@ -24,3 +24,15 @@ Web ứng dụng luyện tập (bản chạy được, lưu trên thiết bị):
 | 10 | Bảng theo dõi | Xong (trong web) | |
 | 11 | Thi thử + quy tắc điều chỉnh | Xong (trong web); chưa có nguồn đề có audio | |
 | 12 | Bài học Ngày 1 | Xong (trong web) | |
+
+## Phát triển app Expo (monorepo)
+
+Web tĩnh `app/` và `web/` vẫn chạy bình thường trên GitHub Pages. Code app mới nằm ở `apps/mobile` (Expo SDK 58) và `packages/*`.
+
+```bash
+npm ci
+npm run lint && npm run typecheck && npm test   # giống CI
+npm run web                                     # mở app Expo bằng trình duyệt
+```
+
+Cần Node 22 (xem `.nvmrc`). Dependency app Expo cài bằng `npx expo install <gói>` trong `apps/mobile`.
