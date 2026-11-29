@@ -71,6 +71,26 @@ void box2;
   await page.goto(`${base}/review`);
   await must(() => page.getByText('Ôn câu sai').first().waitFor({ timeout: 8000 }), 'review screen opens');
 
+  // Path, progress, vocab and speaking screens.
+  await page.goto(`${base}/path`);
+  await must(() => page.getByText('Lộ trình 90 ngày').waitFor({ timeout: 8000 }), 'path screen opens');
+  await page.goto(`${base}/progress`);
+  await must(() => page.getByText('13 tuần gần nhất').waitFor({ timeout: 8000 }), 'progress screen has the heatmap');
+  await page.goto(`${base}/practice/vocab`);
+  await page.getByRole('button', { name: /^(Bắt đầu|Học|Ôn)/ }).first().click();
+  await must(() => page.getByRole('button', { name: /Lật|Xem nghĩa/ }).first().waitFor({ timeout: 5000 }), 'vocab card shows');
+  await page.goto(`${base}/practice/speaking`);
+  await must(() => page.getByText('Nói').first().waitFor({ timeout: 8000 }), 'speaking list opens');
+
+  // Phone and iPad layouts must not scroll sideways.
+  for (const [w, h] of [[390, 844], [1024, 768]]) {
+    await page.setViewportSize({ width: w, height: h });
+    await page.goto(`${base}/progress`);
+    await page.getByText('13 tuần gần nhất').waitFor({ timeout: 8000 });
+    const over = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
+    await must(async () => { if (over) throw new Error('horizontal overflow'); }, `no horizontal scroll at ${w}x${h}`);
+  }
+
   const real = errors.filter((e) => !/favicon|speech|Failed to load resource/i.test(e));
   if (real.length) { console.error('Console errors:\n' + real.join('\n')); process.exitCode = 1; }
   else console.log('smoke: OK');
