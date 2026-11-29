@@ -1,5 +1,5 @@
 import {
-  XP, bumpActivity, dictationXp, rateCard, recordWrong, reviewAnswer, taskDoneKey,
+  XP, dictationXp, rateCard, recordWrong, reviewAnswer, taskDoneKey,
   type Attempt, type Question, type UserState,
 } from '@lt90/core';
 import type { Action, Ctx } from './actions';
@@ -7,36 +7,50 @@ import { initialState } from './state';
 
 export const MAX_ATTEMPTS = 800;
 
-const bump = (s: UserState, points: number, ctx: Ctx): UserState => ({
-  ...s,
-  xp: s.xp + points,
-  act: bumpActivity(s.act, ctx.today),
-});
+/** Recomputes the cached totals (`xp`, `act`) from base, own and others. */
+export const withTotals = (s: UserState): UserState => {
+  let xp = s.xpBase;
+  const act: Record<string, number> = {};
+  const add = (day: string, a: { count: number; xp: number }) => {
+    xp += a.xp;
+    act[day] = (act[day] ?? 0) + a.count;
+  };
+  for (const [day, a] of Object.entries(s.own)) add(day, a);
+  for (const [key, a] of Object.entries(s.others)) add(key.split('|')[0] as string, a);
+  return { ...s, xp, act };
+};
+
+const bump = (s: UserState, points: number, ctx: Ctx): UserState => {
+  const cur = s.own[ctx.today] ?? { count: 0, xp: 0 };
+  return withTotals({ ...s, own: { ...s.own, [ctx.today]: { count: cur.count + 1, xp: cur.xp + points } } });
+};
 
 const withAttempt = (s: UserState, q: Question, ok: boolean, ctx: Ctx): UserState => {
   const a: Attempt = { id: ctx.newId(), day: ctx.today, part: q.part, topic: q.topic, ok, qid: q.id };
   return { ...s, attempts: [...s.attempts, a].slice(-MAX_ATTEMPTS) };
 };
 
+const stamp = (s: UserState, name: string, ctx: Ctx): UserState => ({ ...s, stamps: { ...s.stamps, [name]: ctx.nowIso } });
+
 const markDone = (s: UserState, key: Parameters<typeof taskDoneKey>[1], ctx: Ctx): UserState => {
   const k = taskDoneKey(ctx.today, key);
-  return s.done[k] ? s : { ...s, done: { ...s.done, [k]: true } };
+  return s.done[k] ? s : stamp({ ...s, done: { ...s.done, [k]: true } }, `task:${k}`, ctx);
 };
 
 export const reducer = (s: UserState, a: Action, ctx: Ctx): UserState => {
   switch (a.type) {
     case 'profile/set':
-      return { ...s, profile: a.profile };
+      return stamp({ ...s, profile: a.profile }, 'profile', ctx);
     case 'settings/set':
-      return { ...s, theme: a.theme ?? s.theme, ttsRate: a.ttsRate ?? s.ttsRate };
+      return stamp({ ...s, theme: a.theme ?? s.theme, ttsRate: a.ttsRate ?? s.ttsRate }, 'settings', ctx);
     case 'task/toggle': {
       const k = taskDoneKey(ctx.today, a.key);
       if (s.done[k]) {
         const rest = { ...s.done };
         delete rest[k]; // un-ticking does not take XP back (like v1)
-        return { ...s, done: rest };
+        return stamp({ ...s, done: rest }, `task:${k}`, ctx);
       }
-      return bump({ ...s, done: { ...s.done, [k]: true } }, XP.task, ctx);
+      return bump(stamp({ ...s, done: { ...s.done, [k]: true } }, `task:${k}`, ctx), XP.task, ctx);
     }
     case 'task/mark':
       return markDone(s, a.key, ctx);

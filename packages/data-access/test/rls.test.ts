@@ -84,6 +84,24 @@ describe('row level security', () => {
   });
 });
 
+describe('merge triggers', () => {
+  it('never lowers wrong_count or best_acc and keeps the earliest born date', async () => {
+    await db.exec(`
+      insert into public.wrong_items (user_id, qid, due, wrong_count) values ('${A}', 'p5-70', '2026-01-02', 3);
+      insert into public.dictation (user_id, item_id, best_acc) values ('${A}', 'dict-1', 90);
+      insert into public.vocab_srs (user_id, word, ivl, ease, due, born) values ('${A}', 'deadline', 1, 2.3, '2026-01-02', '2026-01-01');
+      update public.wrong_items set wrong_count = 1 where qid = 'p5-70';
+      update public.dictation set best_acc = 40 where item_id = 'dict-1';
+      update public.vocab_srs set born = '2026-02-01' where word = 'deadline';`);
+    const w = await db.query<{ wrong_count: number }>(`select wrong_count from public.wrong_items where qid = 'p5-70'`);
+    const d = await db.query<{ best_acc: number }>(`select best_acc from public.dictation where item_id = 'dict-1'`);
+    const v = await db.query<{ born: string }>(`select born::text from public.vocab_srs where word = 'deadline'`);
+    expect(w.rows[0]?.wrong_count).toBe(3);
+    expect(d.rows[0]?.best_acc).toBe(90);
+    expect(v.rows[0]?.born).toBe('2026-01-01');
+  });
+});
+
 describe('constraints and limits', () => {
   it('rejects bad qids and out-of-range values', async () => {
     await fails(as(db, A, () => db.query(`insert into public.wrong_items (user_id, qid, due) values ('${A}', 'bad', '2026-01-02')`)));

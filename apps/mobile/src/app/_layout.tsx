@@ -5,6 +5,7 @@ import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import { ActivityIndicator, View } from 'react-native';
 import { AppProvider, useAppState } from '../state/AppProvider';
+import { SyncProvider } from '../state/SyncProvider';
 import { AppThemeProvider, useTheme } from '../theme/ThemeProvider';
 
 const Shell = () => {
@@ -36,7 +37,9 @@ export default function RootLayout() {
   if (!loaded && !error) return spinner;
   return (
     <AppProvider fallback={spinner}>
-      <Themed />
+      <SyncProvider>
+        <Themed />
+      </SyncProvider>
     </AppProvider>
   );
 }

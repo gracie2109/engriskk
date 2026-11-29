@@ -1,7 +1,7 @@
 import { useRouter } from 'expo-router';
 import { View } from 'react-native';
 import { useTodayScreen } from '../../features/today/useTodayScreen';
-import { Card, Pill, Screen, StatCard, TaskRow, Text } from '../../ui';
+import { Button, Card, Pill, Screen, StatCard, TaskRow, Text } from '../../ui';
 import { useTheme } from '../../theme/ThemeProvider';
 
 export default function TodayScreen() {
@@ -11,7 +11,10 @@ export default function TodayScreen() {
   return (
     <Screen>
       <View style={{ gap: 4 }}>
-        <Text variant="h1">{t.name ? `Chào ${t.name}` : 'Chào bạn'}</Text>
+        <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+          <Text variant="h1">{t.name ? `Chào ${t.name}` : 'Chào bạn'}</Text>
+          <Button label="⚙ Cài đặt" onPress={() => router.push('/settings')} />
+        </View>
         <Text muted>
           Ngày {t.dayNumber}/{t.totalDays}
           {t.hasStarted ? '' : ` · lộ trình bắt đầu ${t.startDate}`}
