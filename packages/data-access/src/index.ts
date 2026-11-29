@@ -4,3 +4,8 @@ export {
   OTP_LENGTH, RESEND_COOLDOWN_SEC, authErrorMessage, onAuthChange, sendOtp, signOut, verifyOtp,
   type AuthResult,
 } from './supabase/auth';
+export type { Action, Ctx } from './store/actions';
+export { initialState } from './store/state';
+export { reducer, MAX_ATTEMPTS } from './store/reducer';
+export { createStore, systemClock, type Clock, type Store } from './store/store';
+export { STATE_KEY, autoSave, loadState } from './store/persist';
