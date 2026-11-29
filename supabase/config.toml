@@ -1,0 +1,35 @@
+# Supabase local development config (only used with `supabase start`, which needs Docker).
+project_id = "lt90"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public"]
+max_rows = 1000
+
+[db]
+port = 54322
+major_version = 17
+
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]
+
+[auth]
+enabled = true
+site_url = "http://localhost:8081"
+additional_redirect_urls = ["http://localhost:8081"]
+jwt_expiry = 3600
+enable_signup = true
+
+[auth.email]
+enable_signup = true
+enable_confirmations = true
+otp_length = 6
+otp_expiry = 600
+max_frequency = "60s"
+
+# The magic_link template is what signInWithOtp sends. It must show {{ .Token }} (6 digits).
+[auth.email.template.magic_link]
+subject = "Mã đăng nhập Lộ Trình 90"
+content_path = "./supabase/templates/otp.html"
