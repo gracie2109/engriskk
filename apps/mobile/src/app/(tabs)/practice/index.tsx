@@ -5,10 +5,10 @@ import { Card, Pill, Screen, Text } from '../../../ui';
 const ITEMS: { title: string; hint: string; route: string | null }[] = [
   { title: 'Nghe chép chính tả', hint: '40 câu, chấm theo từng từ', route: '/practice/dictation' },
   { title: 'Từ vựng', hint: 'Thẻ ôn lặp lại ngắt quãng', route: null },
-  { title: 'Ngữ pháp', hint: '17 chủ điểm kèm bài tập', route: null },
-  { title: 'Đọc hiểu', hint: 'Part 7, bài ngắn', route: null },
+  { title: 'Ngữ pháp', hint: '17 chủ điểm kèm bài tập', route: '/practice/grammar' },
+  { title: 'Đọc hiểu', hint: 'Part 7, bài ngắn', route: '/practice/reading' },
   { title: 'Nói và shadowing', hint: '6 đề nói', route: null },
-  { title: 'Thi thử', hint: 'Bản ngắn 20 câu, bản đầy đủ 75 câu', route: null },
+  { title: 'Thi thử', hint: 'Bản ngắn 20 câu, bản đầy đủ 75 câu', route: '/practice/mock' },
 ];
 
 export default function PracticeMenu() {
