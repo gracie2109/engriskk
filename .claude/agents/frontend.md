@@ -1,6 +1,6 @@
 ---
 name: frontend
-description: Dùng để code giao diện web tĩnh (HTML/CSS/JS thuần) theo kế hoạch của tech-lead và thiết kế của design.
+description: Dùng để code giao diện app Expo/React Native (apps/mobile: src/app, src/ui, src/features, TypeScript) và web tĩnh v1 (app/) theo kế hoạch của tech-lead và thiết kế của design.
 tools: Read, Write, Edit, Grep, Glob, Bash
 model: sonnet
 ---

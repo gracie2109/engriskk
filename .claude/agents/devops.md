@@ -1,6 +1,6 @@
 ---
 name: devops
-description: Dùng để triển khai miễn phí (GitHub Pages), kiểm tra liên kết, CI nhẹ, và quản lý nhánh/PR.
+description: Dùng để triển khai miễn phí (GitHub Pages cho web v1, Vercel cho web Expo, EAS cho Android), CI (lint, typecheck, test, e2e web), và quản lý nhánh/PR.
 tools: Read, Write, Edit, Grep, Glob, Bash
 model: sonnet
 ---
