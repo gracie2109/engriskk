@@ -1,6 +1,7 @@
 // Smoke test on the exported web build: onboarding, tick a task, reload keeps it.
 // Run: npx expo export -p web && node e2e/smoke.mjs
 import { chromium } from 'playwright';
+import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { serve } from './serve.mjs';
 
@@ -39,6 +40,17 @@ void box2;
   await page.getByLabel('Gõ lại câu bạn nghe').fill('my name is linh and i am a developer');
   await page.getByRole('button', { name: 'Kiểm tra' }).click();
   await must(() => page.getByText('100%').first().waitFor({ timeout: 5000 }), 'dictation scores 100% for the right text');
+
+  // Import a v1 backup (dry run, then apply) and check the account screen without Supabase.
+  await page.goto(`${base}/settings/import`);
+  const backup = readFileSync(join(import.meta.dirname, '../../../packages/data-access/test/fixtures/v1-backup.json'), 'utf8');
+  await page.getByLabel('Nội dung sao lưu').fill(backup);
+  await page.getByRole('button', { name: 'Xem trước' }).click();
+  await must(() => page.getByText('Sẽ nhập').waitFor({ timeout: 5000 }), 'import preview lists what will be added');
+  await page.getByRole('button', { name: 'Nhập vào app' }).click();
+  await must(() => page.getByText('Đã nhập xong').waitFor({ timeout: 5000 }), 'import applies');
+  await page.goto(`${base}/settings/account`);
+  await must(() => page.getByText('chưa nối với máy chủ').waitFor({ timeout: 5000 }), 'account screen explains guest-only mode');
 
   const real = errors.filter((e) => !/favicon|speech|Failed to load resource/i.test(e));
   if (real.length) { console.error('Console errors:\n' + real.join('\n')); process.exitCode = 1; }

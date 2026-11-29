@@ -14,7 +14,7 @@ export type SyncContextValue = {
   session: Session | null;
   lastReport: SyncReport | null;
   rejected: number;
-  setLastReport: (r: SyncReport) => void;
+  setLastReport: (r: SyncReport | null) => void;
 };
 
 const SyncContext = createContext<SyncContextValue>({ enabled: false, engine: null, session: null, lastReport: null, rejected: 0, setLastReport: () => undefined });
