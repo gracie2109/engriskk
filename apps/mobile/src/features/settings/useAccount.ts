@@ -1,4 +1,4 @@
-import { RESEND_COOLDOWN_SEC, sendOtp, signOut as signOutClient, verifyOtp } from '@lt90/data-access';
+import { RESEND_COOLDOWN_SEC, deleteAccount, sendOtp, signOut as signOutClient, verifyOtp } from '@lt90/data-access';
 import { useEffect, useRef, useState } from 'react';
 import { getSupabase } from '../../platform/supabase';
 import { useAppState, useDispatch, useStoreInstance } from '../../state/AppProvider';
@@ -79,6 +79,16 @@ export const useAccount = () => {
     setLastReport(await engine.syncNow());
     setBusy(false);
   };
+  /** Deletes the account on the server (all rows cascade), then clears this device. */
+  const deleteAccountNow = async (): Promise<string | null> => {
+    if (!client) return 'Chưa nối với máy chủ.';
+    setBusy(true);
+    const r = await deleteAccount(client);
+    setBusy(false);
+    if (!r.ok) return r.message;
+    await signOut();
+    return null;
+  };
   const deleteServerData = async () => {
     if (!engine) return false;
     const ok = await engine.resetRemote();
@@ -88,7 +98,7 @@ export const useAccount = () => {
 
   return {
     enabled, signedInAs: session?.user.email ?? null, email, setEmail, code, setCode, step, busy, message, cooldown,
-    choice, resolve, send, verify, signOut, syncNow, deleteServerData, lastReport, rejected,
+    choice, resolve, send, verify, signOut, syncNow, deleteServerData, deleteAccountNow, lastReport, rejected,
     pending: engine?.pending() ?? 0, hasLocalData, store,
   };
 };

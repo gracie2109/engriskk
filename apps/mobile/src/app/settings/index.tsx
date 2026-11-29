@@ -44,6 +44,7 @@ export default function SettingsScreen() {
       <Card>
         <Text variant="h2">Dữ liệu</Text>
         <Button label="Tài khoản và đồng bộ" onPress={() => router.push('/settings/account')} />
+        <Button label="Quyền riêng tư và giới thiệu" onPress={() => router.push('/settings/about')} />
         <Button label="Nhập dữ liệu từ web cũ" onPress={() => router.push('/settings/import')} />
         {confirm ? (
           <View style={{ gap: 8 }}>

@@ -82,6 +82,11 @@ void box2;
   await page.goto(`${base}/practice/speaking`);
   await must(() => page.getByText('Nói').first().waitFor({ timeout: 8000 }), 'speaking list opens');
 
+  await page.goto(`${base}/settings/about`);
+  await must(() => page.getByText('Quyền riêng tư').first().waitFor({ timeout: 8000 }), 'privacy screen opens');
+  await page.goto(`${base}/settings/delete-account`);
+  await must(() => page.getByText(/chưa đăng nhập/).waitFor({ timeout: 8000 }), 'delete-account explains guest mode');
+
   // Phone and iPad layouts must not scroll sideways.
   for (const [w, h] of [[390, 844], [1024, 768]]) {
     await page.setViewportSize({ width: w, height: h });

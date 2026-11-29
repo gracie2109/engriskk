@@ -33,3 +33,12 @@ max_frequency = "60s"
 [auth.email.template.magic_link]
 subject = "Mã đăng nhập Lộ Trình 90"
 content_path = "./supabase/templates/otp.html"
+
+[auth.rate_limit]
+# Per hour, per IP. Keeps OTP email abuse and brute-force guesses low.
+email_sent = 4
+sign_in_sign_ups = 30
+token_verifications = 30
+
+[functions.delete-account]
+verify_jwt = true
