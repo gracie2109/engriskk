@@ -30,25 +30,25 @@ export const AppProvider = ({ children, fallback }: { children: ReactNode; fallb
   return <StoreContext.Provider value={store}>{children}</StoreContext.Provider>;
 };
 
-const useStore = (): Store => {
+export const useStoreInstance = (): Store => {
   const s = useContext(StoreContext);
   if (!s) throw new Error('AppProvider is missing');
   return s;
 };
 
 export const useAppState = <T,>(select: (s: UserState) => T): T => {
-  const store = useStore();
+  const store = useStoreInstance();
   return select(useSyncExternalStore(store.subscribe, store.getState, store.getState));
 };
 
 export const useDispatch = (): ((a: Action) => void) => {
-  const store = useStore();
+  const store = useStoreInstance();
   return useCallback((a: Action) => store.dispatch(a), [store]);
 };
 
 /** Today's study day (device time); refreshed when the app returns to the foreground (past midnight). */
 export const useTodayYmd = () => {
-  const store = useStore();
+  const store = useStoreInstance();
   const [today, setToday] = useState(store.today());
   useEffect(() => {
     const sub = AppState.addEventListener('change', (st) => {
