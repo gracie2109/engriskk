@@ -1,6 +1,6 @@
 ---
 name: dba
-description: Dùng để thiết kế schema dữ liệu (cấu trúc JSON trong localStorage, ngân hàng câu hỏi/từ vựng) và di chuyển phiên bản.
+description: Dùng để thiết kế schema Postgres/Supabase (supabase/migrations, RLS, trigger), schema nội dung (packages/content) và di chuyển phiên bản dữ liệu.
 tools: Read, Write, Edit, Grep, Glob, Bash
 model: sonnet
 ---

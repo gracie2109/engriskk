@@ -3,7 +3,7 @@ name: personal-supabase-standards
 description: Personal Supabase standards. Use ONLY when the project actually uses Supabase (supabase-js, @supabase/ssr, supabase/ directory, migrations, RLS, Supabase Auth/Storage). Covers OTP email auth, test accounts, migrations, RLS, service-role key handling and data-access layering.
 ---
 
-> **CHƯA ÁP DỤNG:** repo này hiện không dùng Supabase (chỉ localStorage, không backend). Skill được giữ sẵn để dùng nếu sau này grace chọn Supabase. Khi đó cũng nạp skill `supabase:supabase` chính thức.
+> **Đang áp dụng:** repo dùng Supabase (migrations trong `supabase/`, đăng nhập OTP, đồng bộ trong `packages/data-access`). Cũng nạp skill `supabase:supabase` chính thức.
 
 # Personal Supabase Standards
 

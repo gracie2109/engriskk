@@ -1,6 +1,6 @@
 ---
 name: backend
-description: Dùng cho lớp lưu trữ và logic dữ liệu phía trình duyệt (localStorage, sao lưu JSON, nhập/xuất, chấm điểm, lặp lại ngắt quãng); không có server.
+description: Dùng cho logic học thuần (packages/core), lưu trên máy, đồng bộ Supabase (packages/data-access), nhập/xuất, chấm điểm, lặp lại ngắt quãng. Không để khóa service-role trong app.
 tools: Read, Write, Edit, Grep, Glob, Bash
 model: sonnet
 ---
