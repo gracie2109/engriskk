@@ -52,6 +52,25 @@ void box2;
   await page.goto(`${base}/settings/account`);
   await must(() => page.getByText('chưa nối với máy chủ').waitFor({ timeout: 5000 }), 'account screen explains guest-only mode');
 
+  // A short quiz from the reading list: answer, see the explanation, finish.
+  await page.goto(`${base}/practice/reading`);
+  await page.getByRole('button', { name: /Bài đọc 1/ }).click();
+  await must(() => page.getByText('Câu 1/3').waitFor({ timeout: 8000 }), 'quiz opens with 3 questions');
+  await page.getByRole('button', { name: /^A\./ }).click();
+  await must(() => page.getByRole('button', { name: /, đúng$/ }).first().waitFor({ timeout: 3000 }), 'quiz marks the right answer');
+
+  // Mock test (short): answer nothing, submit, see result and an estimate.
+  await page.goto(`${base}/practice/mock`);
+  await page.getByRole('button', { name: /Bản ngắn/ }).click();
+  await must(() => page.getByText('Câu 1/20').waitFor({ timeout: 8000 }), 'mock has 20 questions');
+  for (let i = 0; i < 19; i++) await page.getByRole('button', { name: 'Sau ›' }).click();
+  await page.getByRole('button', { name: 'Nộp bài' }).click();
+  await must(() => page.getByText(/Ước lượng điểm TOEIC/).waitFor({ timeout: 5000 }), 'mock shows an estimate');
+
+  // The wrong answers from the mock are now due tomorrow; the review screen must open.
+  await page.goto(`${base}/review`);
+  await must(() => page.getByText('Ôn câu sai').first().waitFor({ timeout: 8000 }), 'review screen opens');
+
   const real = errors.filter((e) => !/favicon|speech|Failed to load resource/i.test(e));
   if (real.length) { console.error('Console errors:\n' + real.join('\n')); process.exitCode = 1; }
   else console.log('smoke: OK');

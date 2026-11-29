@@ -8,3 +8,4 @@ export { TaskRow } from './TaskRow';
 export { Text } from './Text';
 export { ComingSoon } from './ComingSoon';
 export { BackButton } from './BackButton';
+export { QuizOption } from './QuizOption';

@@ -5,10 +5,10 @@ export type TaskInfo = { key: TaskKey; title: string; detail: string; time: stri
 const BASE: Record<TaskKey, { title: string; time: string; route: string | null }> = {
   vocab: { title: 'Từ vựng', time: '30 phút', route: null },
   listen: { title: 'Nghe chép chính tả', time: '50 phút', route: '/practice/dictation' },
-  gram: { title: 'Ngữ pháp', time: '40 phút', route: null },
-  read: { title: 'Đọc hiểu', time: '25 phút', route: null },
+  gram: { title: 'Ngữ pháp', time: '40 phút', route: '/practice/grammar' },
+  read: { title: 'Đọc hiểu', time: '25 phút', route: '/practice/reading' },
   speak: { title: 'Nói', time: '25 phút', route: null },
-  log: { title: 'Ôn câu sai', time: '10 phút', route: null },
+  log: { title: 'Ôn câu sai', time: '10 phút', route: '/review' },
 };
 
 const detailFor = (key: TaskKey, d: DayItem | undefined): string => {
