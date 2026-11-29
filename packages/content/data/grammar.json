@@ -1,0 +1,155 @@
+[
+  {
+    "id": "tobe",
+    "title": "To be: am / is / are",
+    "body": "Động từ 'to be' nghĩa là 'là, thì, ở'. I đi với am; he/she/it đi với is; you/we/they đi với are. Phủ định thêm not, câu hỏi đảo to be lên đầu.",
+    "examples": [
+      "I am a developer.",
+      "Is the report ready?"
+    ]
+  },
+  {
+    "id": "ps",
+    "title": "Hiện tại đơn",
+    "body": "Dùng cho thói quen, sự thật. Ngôi thứ ba số ít thêm -s/-es; phủ định và nghi vấn dùng do/does.",
+    "examples": [
+      "She works in Hanoi.",
+      "Does he like meetings?"
+    ]
+  },
+  {
+    "id": "pc",
+    "title": "Hiện tại tiếp diễn",
+    "body": "Dùng cho việc đang diễn ra: am/is/are + V-ing. Dấu hiệu: now, at the moment, Look!",
+    "examples": [
+      "The server is crashing.",
+      "We are testing the app now."
+    ]
+  },
+  {
+    "id": "past",
+    "title": "Quá khứ đơn và quá khứ hoàn thành",
+    "body": "Quá khứ đơn nói việc đã xong tại một thời điểm (yesterday, last week): V-ed hoặc dạng bất quy tắc. Quá khứ hoàn thành (had + V3) nói việc xảy ra trước một mốc quá khứ khác.",
+    "examples": [
+      "We finished the report yesterday.",
+      "The meeting had started when I arrived."
+    ]
+  },
+  {
+    "id": "perfect",
+    "title": "Hiện tại hoàn thành",
+    "body": "have/has + V3. Dùng với for (khoảng thời gian), since (mốc), already, yet, hoặc khi việc quá khứ còn ảnh hưởng hiện tại.",
+    "examples": [
+      "I have worked here for two years.",
+      "She has lost her keys."
+    ]
+  },
+  {
+    "id": "future",
+    "title": "Tương lai: will và be going to",
+    "body": "'will' cho quyết định tức thời, dự đoán; 'be going to' cho kế hoạch đã định.",
+    "examples": [
+      "I will help you.",
+      "We are going to release it on Friday."
+    ]
+  },
+  {
+    "id": "modal",
+    "title": "Động từ khuyết thiếu",
+    "body": "can, could, should, must, may + động từ nguyên mẫu. must: bắt buộc; should: lời khuyên; can/could: khả năng, xin phép.",
+    "examples": [
+      "You must wear a helmet.",
+      "Could you send the file?"
+    ]
+  },
+  {
+    "id": "count",
+    "title": "Danh từ đếm được và không đếm được",
+    "body": "Đếm được dùng many, a few; không đếm được dùng much, a little (coffee, information, advice). Câu phủ định và nghi vấn thường dùng any.",
+    "examples": [
+      "There isn't any milk.",
+      "How many tickets do you need?"
+    ]
+  },
+  {
+    "id": "article",
+    "title": "Mạo từ a / an / the",
+    "body": "a/an cho danh từ đếm được số ít chưa xác định; the cho thứ đã xác định hoặc duy nhất; không dùng mạo từ với danh từ không đếm được nói chung.",
+    "examples": [
+      "I need a laptop.",
+      "Send me the file you mentioned."
+    ]
+  },
+  {
+    "id": "prep",
+    "title": "Giới từ",
+    "body": "Thời gian: at + giờ, on + thứ/ngày, in + tháng/năm, by + hạn chót. Nhiều cụm cố định cần học thuộc: interested in, apologize for, ask for.",
+    "examples": [
+      "See you at 9 on Monday.",
+      "She is interested in cloud security."
+    ]
+  },
+  {
+    "id": "wordform",
+    "title": "Dạng từ (word form)",
+    "body": "Xác định vị trí từ: sau mạo từ/tính từ sở hữu là danh từ, trước danh từ là tính từ, bổ nghĩa động từ là trạng từ (-ly). Đây là dạng chiếm nhiều nhất ở Part 5.",
+    "examples": [
+      "a reliable solution (tính từ)",
+      "speak clearly (trạng từ)"
+    ]
+  },
+  {
+    "id": "comp",
+    "title": "So sánh",
+    "body": "Tính từ ngắn: -er than / the -est. Tính từ dài: more ... than / the most ...",
+    "examples": [
+      "This laptop is faster than that one.",
+      "It is the best option."
+    ]
+  },
+  {
+    "id": "ger",
+    "title": "V-ing và to V",
+    "body": "enjoy, avoid, finish, look forward to + V-ing; decide, want, plan, hope + to V.",
+    "examples": [
+      "She enjoys coding.",
+      "We decided to sign it."
+    ]
+  },
+  {
+    "id": "passive",
+    "title": "Câu bị động",
+    "body": "be + V3. Dùng khi người làm không quan trọng hoặc không rõ: The report was written by the finance team.",
+    "examples": [
+      "The invoice was paid.",
+      "All forms must be submitted."
+    ]
+  },
+  {
+    "id": "conj",
+    "title": "Liên từ",
+    "body": "because + mệnh đề, because of + cụm danh từ; although + mệnh đề (đối lập); neither ... nor, either ... or.",
+    "examples": [
+      "Although it rained, we went.",
+      "Because of the delay, we left late."
+    ]
+  },
+  {
+    "id": "rel",
+    "title": "Mệnh đề quan hệ",
+    "body": "who thay cho người, which thay cho vật, whose chỉ sở hữu, where chỉ nơi chốn, that dùng cho cả người và vật.",
+    "examples": [
+      "The man who called is my client.",
+      "The tool which we use is free."
+    ]
+  },
+  {
+    "id": "cond",
+    "title": "Câu điều kiện",
+    "body": "Loại 1: If + hiện tại đơn, will + V (có thể xảy ra). Loại 2: If + quá khứ đơn, would + V (giả định).",
+    "examples": [
+      "If it rains, we will stay.",
+      "If I had time, I would study more."
+    ]
+  }
+]

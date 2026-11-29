@@ -1,0 +1,142 @@
+[
+  {
+    "id": "p3-0",
+    "lines": [
+      "Woman: Hi Ken, did you finish the sales report?",
+      "Man: Almost. I'm waiting for numbers from the Seoul office.",
+      "Woman: The deadline is tomorrow morning. Can you send a draft tonight?",
+      "Man: Yes, I'll email it by eight."
+    ],
+    "questions": [
+      {
+        "id": "p3-0-0",
+        "stem": "What is the man waiting for?",
+        "options": [
+          "Numbers from another office",
+          "Approval from his manager",
+          "A new computer",
+          "A meeting room"
+        ],
+        "answer": 0,
+        "explanation": "Người đàn ông nói đang đợi số liệu từ văn phòng Seoul."
+      },
+      {
+        "id": "p3-0-1",
+        "stem": "What will the man do tonight?",
+        "options": [
+          "Send a draft",
+          "Call the client",
+          "Visit Seoul",
+          "Cancel the meeting"
+        ],
+        "answer": 0,
+        "explanation": "Anh ấy hứa gửi email bản nháp trước tám giờ."
+      }
+    ]
+  },
+  {
+    "id": "p3-1",
+    "lines": [
+      "Man: Excuse me, is the ten o'clock train to Hanoi on time?",
+      "Woman: It's delayed by thirty minutes because of a signal problem.",
+      "Man: Then I'll have time to buy a coffee. Where is the cafe?",
+      "Woman: Down the hall, next to platform two."
+    ],
+    "questions": [
+      {
+        "id": "p3-1-0",
+        "stem": "Why is the train late?",
+        "options": [
+          "There is a signal problem",
+          "The weather is bad",
+          "There is a strike",
+          "There are few passengers"
+        ],
+        "answer": 0,
+        "explanation": "Người phụ nữ nêu nguyên nhân: signal problem."
+      },
+      {
+        "id": "p3-1-1",
+        "stem": "Where does the man want to go?",
+        "options": [
+          "A cafe",
+          "The ticket office",
+          "Platform one",
+          "The airport"
+        ],
+        "answer": 0,
+        "explanation": "Anh ấy hỏi cafe nằm ở đâu."
+      }
+    ]
+  },
+  {
+    "id": "p3-2",
+    "lines": [
+      "Woman: Our team lunch is on Friday. Do you prefer Italian or Vietnamese food?",
+      "Man: Vietnamese, but Linh is vegetarian.",
+      "Woman: Then let's pick a place with vegetarian options. I'll book a table for eight.",
+      "Man: Great. Please make it for twelve o'clock."
+    ],
+    "questions": [
+      {
+        "id": "p3-2-0",
+        "stem": "What is the conversation mainly about?",
+        "options": [
+          "A team lunch plan",
+          "A job interview",
+          "A product launch",
+          "A holiday"
+        ],
+        "answer": 0,
+        "explanation": "Cả hai bàn kế hoạch bữa trưa của nhóm."
+      },
+      {
+        "id": "p3-2-1",
+        "stem": "What does the man ask the woman to do?",
+        "options": [
+          "Reserve the table for noon",
+          "Cancel Friday's lunch",
+          "Order food online",
+          "Invite Linh"
+        ],
+        "answer": 0,
+        "explanation": "Anh ấy nhờ đặt bàn vào lúc 12 giờ."
+      }
+    ]
+  },
+  {
+    "id": "p3-3",
+    "lines": [
+      "Man: The website has been slow since this morning.",
+      "Woman: I know. The developers are checking the server.",
+      "Man: Should I tell customers?",
+      "Woman: Yes, post a short notice and apologize for the delay."
+    ],
+    "questions": [
+      {
+        "id": "p3-3-0",
+        "stem": "What problem do they discuss?",
+        "options": [
+          "A slow website",
+          "Wrong prices",
+          "Late delivery",
+          "A lost password"
+        ],
+        "answer": 0,
+        "explanation": "Họ nói trang web chậm từ sáng."
+      },
+      {
+        "id": "p3-3-1",
+        "stem": "What does the woman suggest?",
+        "options": [
+          "Posting a notice",
+          "Restarting the computers",
+          "Hiring developers",
+          "Closing the site"
+        ],
+        "answer": 0,
+        "explanation": "Cô ấy đề nghị đăng thông báo ngắn và xin lỗi."
+      }
+    ]
+  }
+]

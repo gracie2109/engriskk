@@ -1,0 +1,63 @@
+[
+  {
+    "id": "speak-0",
+    "title": "Tự giới thiệu",
+    "task": "Nói 45-60 giây về bạn: tên, công việc, nơi làm việc, vì sao học tiếng Anh.",
+    "script": [
+      "Hello, my name is Linh. I am a full-stack developer.",
+      "I work for a software company in Ho Chi Minh City.",
+      "My team is small, but we are very busy.",
+      "I am learning English because I want to speak with my coworkers."
+    ]
+  },
+  {
+    "id": "speak-1",
+    "title": "Báo cáo stand-up",
+    "task": "Nói 3 ý: hôm qua làm gì, hôm nay làm gì, đang vướng gì.",
+    "script": [
+      "Yesterday I fixed a bug in the login page.",
+      "Today I am going to work on the payment API.",
+      "I am blocked because the test server is down."
+    ]
+  },
+  {
+    "id": "speak-2",
+    "title": "Mô tả một lỗi",
+    "task": "Giải thích lỗi xảy ra khi nào, hậu quả và cách sửa trong 1 phút.",
+    "script": [
+      "The bug happens when the user clicks the button twice.",
+      "The page sends two requests, so the order is created twice.",
+      "I fixed it by disabling the button after the first click."
+    ]
+  },
+  {
+    "id": "speak-3",
+    "title": "Mô tả nơi làm việc",
+    "task": "Mô tả văn phòng, đồng nghiệp và một ngày làm việc thông thường.",
+    "script": [
+      "My office is on the fifth floor of a small building.",
+      "I sit next to the window, and my team sits nearby.",
+      "Every morning we have a short meeting at nine o'clock."
+    ]
+  },
+  {
+    "id": "speak-4",
+    "title": "Hẹn lịch họp",
+    "task": "Đề nghị một giờ họp, hỏi người kia có rảnh không và chốt lịch.",
+    "script": [
+      "Are you free on Thursday afternoon?",
+      "Could we meet at three o'clock?",
+      "Great, I will send you a calendar invitation."
+    ]
+  },
+  {
+    "id": "speak-5",
+    "title": "Phỏng vấn: điểm mạnh",
+    "task": "Nói 2 điểm mạnh kèm ví dụ ngắn.",
+    "script": [
+      "One of my strengths is problem solving.",
+      "Last month I found the cause of a slow database query.",
+      "I am also a reliable teammate and I always meet deadlines."
+    ]
+  }
+]

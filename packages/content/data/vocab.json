@@ -1,0 +1,702 @@
+[
+  {
+    "id": "v-deadline",
+    "word": "deadline",
+    "pos": "n",
+    "meaningVi": "hạn chót",
+    "exampleEn": "The deadline is Friday."
+  },
+  {
+    "id": "v-meeting",
+    "word": "meeting",
+    "pos": "n",
+    "meaningVi": "cuộc họp",
+    "exampleEn": "The meeting starts at nine."
+  },
+  {
+    "id": "v-schedule",
+    "word": "schedule",
+    "pos": "n",
+    "meaningVi": "lịch trình",
+    "exampleEn": "Please check the schedule."
+  },
+  {
+    "id": "v-manager",
+    "word": "manager",
+    "pos": "n",
+    "meaningVi": "quản lý",
+    "exampleEn": "My manager is friendly."
+  },
+  {
+    "id": "v-customer",
+    "word": "customer",
+    "pos": "n",
+    "meaningVi": "khách hàng",
+    "exampleEn": "The customer called today."
+  },
+  {
+    "id": "v-colleague",
+    "word": "colleague",
+    "pos": "n",
+    "meaningVi": "đồng nghiệp",
+    "exampleEn": "My colleague helped me."
+  },
+  {
+    "id": "v-report",
+    "word": "report",
+    "pos": "n",
+    "meaningVi": "báo cáo",
+    "exampleEn": "I wrote a short report."
+  },
+  {
+    "id": "v-project",
+    "word": "project",
+    "pos": "n",
+    "meaningVi": "dự án",
+    "exampleEn": "This project is important."
+  },
+  {
+    "id": "v-task",
+    "word": "task",
+    "pos": "n",
+    "meaningVi": "nhiệm vụ",
+    "exampleEn": "I finished three tasks."
+  },
+  {
+    "id": "v-invoice",
+    "word": "invoice",
+    "pos": "n",
+    "meaningVi": "hóa đơn",
+    "exampleEn": "We sent the invoice."
+  },
+  {
+    "id": "v-budget",
+    "word": "budget",
+    "pos": "n",
+    "meaningVi": "ngân sách",
+    "exampleEn": "The budget is small."
+  },
+  {
+    "id": "v-contract",
+    "word": "contract",
+    "pos": "n",
+    "meaningVi": "hợp đồng",
+    "exampleEn": "She signed the contract."
+  },
+  {
+    "id": "v-client",
+    "word": "client",
+    "pos": "n",
+    "meaningVi": "khách hàng (dịch vụ)",
+    "exampleEn": "Our client lives in Japan."
+  },
+  {
+    "id": "v-salary",
+    "word": "salary",
+    "pos": "n",
+    "meaningVi": "lương",
+    "exampleEn": "His salary increased."
+  },
+  {
+    "id": "v-employee",
+    "word": "employee",
+    "pos": "n",
+    "meaningVi": "nhân viên",
+    "exampleEn": "Each employee has a badge."
+  },
+  {
+    "id": "v-employer",
+    "word": "employer",
+    "pos": "n",
+    "meaningVi": "người tuyển dụng",
+    "exampleEn": "The employer offered a job."
+  },
+  {
+    "id": "v-interview",
+    "word": "interview",
+    "pos": "n",
+    "meaningVi": "buổi phỏng vấn",
+    "exampleEn": "I have an interview today."
+  },
+  {
+    "id": "v-resume",
+    "word": "resume",
+    "pos": "n",
+    "meaningVi": "sơ yếu lý lịch",
+    "exampleEn": "Send your resume by Friday."
+  },
+  {
+    "id": "v-apply",
+    "word": "apply",
+    "pos": "v",
+    "meaningVi": "nộp đơn",
+    "exampleEn": "I want to apply for the job."
+  },
+  {
+    "id": "v-hire",
+    "word": "hire",
+    "pos": "v",
+    "meaningVi": "tuyển dụng",
+    "exampleEn": "They will hire two people."
+  },
+  {
+    "id": "v-attend",
+    "word": "attend",
+    "pos": "v",
+    "meaningVi": "tham dự",
+    "exampleEn": "Please attend the meeting."
+  },
+  {
+    "id": "v-postpone",
+    "word": "postpone",
+    "pos": "v",
+    "meaningVi": "hoãn lại",
+    "exampleEn": "They postponed the launch."
+  },
+  {
+    "id": "v-cancel",
+    "word": "cancel",
+    "pos": "v",
+    "meaningVi": "hủy",
+    "exampleEn": "We cancelled the event."
+  },
+  {
+    "id": "v-submit",
+    "word": "submit",
+    "pos": "v",
+    "meaningVi": "nộp",
+    "exampleEn": "Submit the form today."
+  },
+  {
+    "id": "v-approve",
+    "word": "approve",
+    "pos": "v",
+    "meaningVi": "phê duyệt",
+    "exampleEn": "The boss approved the plan."
+  },
+  {
+    "id": "v-review",
+    "word": "review",
+    "pos": "v",
+    "meaningVi": "xem xét",
+    "exampleEn": "Please review my code."
+  },
+  {
+    "id": "v-deliver",
+    "word": "deliver",
+    "pos": "v",
+    "meaningVi": "giao hàng",
+    "exampleEn": "They deliver in two days."
+  },
+  {
+    "id": "v-order",
+    "word": "order",
+    "pos": "n",
+    "meaningVi": "đơn hàng",
+    "exampleEn": "My order has arrived."
+  },
+  {
+    "id": "v-refund",
+    "word": "refund",
+    "pos": "n",
+    "meaningVi": "hoàn tiền",
+    "exampleEn": "I asked for a refund."
+  },
+  {
+    "id": "v-receipt",
+    "word": "receipt",
+    "pos": "n",
+    "meaningVi": "biên lai",
+    "exampleEn": "Keep the receipt."
+  },
+  {
+    "id": "v-discount",
+    "word": "discount",
+    "pos": "n",
+    "meaningVi": "giảm giá",
+    "exampleEn": "There is a ten percent discount."
+  },
+  {
+    "id": "v-price",
+    "word": "price",
+    "pos": "n",
+    "meaningVi": "giá",
+    "exampleEn": "The price is too high."
+  },
+  {
+    "id": "v-cheap",
+    "word": "cheap",
+    "pos": "adj",
+    "meaningVi": "rẻ",
+    "exampleEn": "This phone is cheap."
+  },
+  {
+    "id": "v-expensive",
+    "word": "expensive",
+    "pos": "adj",
+    "meaningVi": "đắt",
+    "exampleEn": "The hotel is expensive."
+  },
+  {
+    "id": "v-available",
+    "word": "available",
+    "pos": "adj",
+    "meaningVi": "có sẵn",
+    "exampleEn": "Is this item available?"
+  },
+  {
+    "id": "v-popular",
+    "word": "popular",
+    "pos": "adj",
+    "meaningVi": "phổ biến",
+    "exampleEn": "It is a popular product."
+  },
+  {
+    "id": "v-reliable",
+    "word": "reliable",
+    "pos": "adj",
+    "meaningVi": "đáng tin cậy",
+    "exampleEn": "He is a reliable colleague."
+  },
+  {
+    "id": "v-efficient",
+    "word": "efficient",
+    "pos": "adj",
+    "meaningVi": "hiệu quả",
+    "exampleEn": "The system is very efficient."
+  },
+  {
+    "id": "v-urgent",
+    "word": "urgent",
+    "pos": "adj",
+    "meaningVi": "khẩn cấp",
+    "exampleEn": "This is an urgent request."
+  },
+  {
+    "id": "v-server",
+    "word": "server",
+    "pos": "n",
+    "meaningVi": "máy chủ",
+    "exampleEn": "The server is down."
+  },
+  {
+    "id": "v-database",
+    "word": "database",
+    "pos": "n",
+    "meaningVi": "cơ sở dữ liệu",
+    "exampleEn": "The database is slow."
+  },
+  {
+    "id": "v-bug",
+    "word": "bug",
+    "pos": "n",
+    "meaningVi": "lỗi phần mềm",
+    "exampleEn": "I found a bug."
+  },
+  {
+    "id": "v-feature",
+    "word": "feature",
+    "pos": "n",
+    "meaningVi": "tính năng",
+    "exampleEn": "We added a new feature."
+  },
+  {
+    "id": "v-update",
+    "word": "update",
+    "pos": "n",
+    "meaningVi": "bản cập nhật",
+    "exampleEn": "Install the update."
+  },
+  {
+    "id": "v-password",
+    "word": "password",
+    "pos": "n",
+    "meaningVi": "mật khẩu",
+    "exampleEn": "I forgot my password."
+  },
+  {
+    "id": "v-website",
+    "word": "website",
+    "pos": "n",
+    "meaningVi": "trang web",
+    "exampleEn": "The website is slow."
+  },
+  {
+    "id": "v-network",
+    "word": "network",
+    "pos": "n",
+    "meaningVi": "mạng",
+    "exampleEn": "The network is unstable."
+  },
+  {
+    "id": "v-device",
+    "word": "device",
+    "pos": "n",
+    "meaningVi": "thiết bị",
+    "exampleEn": "This device is new."
+  },
+  {
+    "id": "v-software",
+    "word": "software",
+    "pos": "n",
+    "meaningVi": "phần mềm",
+    "exampleEn": "We develop software."
+  },
+  {
+    "id": "v-install",
+    "word": "install",
+    "pos": "v",
+    "meaningVi": "cài đặt",
+    "exampleEn": "Please install the app."
+  },
+  {
+    "id": "v-download",
+    "word": "download",
+    "pos": "v",
+    "meaningVi": "tải xuống",
+    "exampleEn": "Download the file here."
+  },
+  {
+    "id": "v-upload",
+    "word": "upload",
+    "pos": "v",
+    "meaningVi": "tải lên",
+    "exampleEn": "Upload your photo."
+  },
+  {
+    "id": "v-delete",
+    "word": "delete",
+    "pos": "v",
+    "meaningVi": "xóa",
+    "exampleEn": "Do not delete this file."
+  },
+  {
+    "id": "v-backup",
+    "word": "backup",
+    "pos": "n",
+    "meaningVi": "bản sao lưu",
+    "exampleEn": "Make a backup first."
+  },
+  {
+    "id": "v-request",
+    "word": "request",
+    "pos": "n",
+    "meaningVi": "yêu cầu",
+    "exampleEn": "I sent a request."
+  },
+  {
+    "id": "v-solution",
+    "word": "solution",
+    "pos": "n",
+    "meaningVi": "giải pháp",
+    "exampleEn": "We found a solution."
+  },
+  {
+    "id": "v-problem",
+    "word": "problem",
+    "pos": "n",
+    "meaningVi": "vấn đề",
+    "exampleEn": "There is a problem."
+  },
+  {
+    "id": "v-fix",
+    "word": "fix",
+    "pos": "v",
+    "meaningVi": "sửa",
+    "exampleEn": "I will fix it today."
+  },
+  {
+    "id": "v-test",
+    "word": "test",
+    "pos": "v",
+    "meaningVi": "kiểm tra",
+    "exampleEn": "Test it before release."
+  },
+  {
+    "id": "v-release",
+    "word": "release",
+    "pos": "v",
+    "meaningVi": "phát hành",
+    "exampleEn": "We release every month."
+  },
+  {
+    "id": "v-airport",
+    "word": "airport",
+    "pos": "n",
+    "meaningVi": "sân bay",
+    "exampleEn": "The airport is far."
+  },
+  {
+    "id": "v-flight",
+    "word": "flight",
+    "pos": "n",
+    "meaningVi": "chuyến bay",
+    "exampleEn": "My flight is delayed."
+  },
+  {
+    "id": "v-ticket",
+    "word": "ticket",
+    "pos": "n",
+    "meaningVi": "vé",
+    "exampleEn": "I bought two tickets."
+  },
+  {
+    "id": "v-passport",
+    "word": "passport",
+    "pos": "n",
+    "meaningVi": "hộ chiếu",
+    "exampleEn": "Bring your passport."
+  },
+  {
+    "id": "v-luggage",
+    "word": "luggage",
+    "pos": "n",
+    "meaningVi": "hành lý",
+    "exampleEn": "My luggage is heavy."
+  },
+  {
+    "id": "v-reservation",
+    "word": "reservation",
+    "pos": "n",
+    "meaningVi": "đặt chỗ",
+    "exampleEn": "I made a reservation."
+  },
+  {
+    "id": "v-hotel",
+    "word": "hotel",
+    "pos": "n",
+    "meaningVi": "khách sạn",
+    "exampleEn": "The hotel is near the beach."
+  },
+  {
+    "id": "v-departure",
+    "word": "departure",
+    "pos": "n",
+    "meaningVi": "khởi hành",
+    "exampleEn": "Departure is at six."
+  },
+  {
+    "id": "v-arrival",
+    "word": "arrival",
+    "pos": "n",
+    "meaningVi": "đến nơi",
+    "exampleEn": "The arrival time is noon."
+  },
+  {
+    "id": "v-delay",
+    "word": "delay",
+    "pos": "n",
+    "meaningVi": "sự chậm trễ",
+    "exampleEn": "There was a long delay."
+  },
+  {
+    "id": "v-platform",
+    "word": "platform",
+    "pos": "n",
+    "meaningVi": "sân ga",
+    "exampleEn": "The train is at platform two."
+  },
+  {
+    "id": "v-direction",
+    "word": "direction",
+    "pos": "n",
+    "meaningVi": "hướng đi",
+    "exampleEn": "Ask for directions."
+  },
+  {
+    "id": "v-map",
+    "word": "map",
+    "pos": "n",
+    "meaningVi": "bản đồ",
+    "exampleEn": "Check the map."
+  },
+  {
+    "id": "v-tourist",
+    "word": "tourist",
+    "pos": "n",
+    "meaningVi": "khách du lịch",
+    "exampleEn": "Many tourists visit here."
+  },
+  {
+    "id": "v-appointment",
+    "word": "appointment",
+    "pos": "n",
+    "meaningVi": "cuộc hẹn",
+    "exampleEn": "I have an appointment at three."
+  },
+  {
+    "id": "v-agenda",
+    "word": "agenda",
+    "pos": "n",
+    "meaningVi": "chương trình họp",
+    "exampleEn": "Please read the agenda."
+  },
+  {
+    "id": "v-proposal",
+    "word": "proposal",
+    "pos": "n",
+    "meaningVi": "đề xuất",
+    "exampleEn": "She presented a proposal."
+  },
+  {
+    "id": "v-presentation",
+    "word": "presentation",
+    "pos": "n",
+    "meaningVi": "bài thuyết trình",
+    "exampleEn": "My presentation is tomorrow."
+  },
+  {
+    "id": "v-negotiate",
+    "word": "negotiate",
+    "pos": "v",
+    "meaningVi": "đàm phán",
+    "exampleEn": "They negotiate the price."
+  },
+  {
+    "id": "v-agree",
+    "word": "agree",
+    "pos": "v",
+    "meaningVi": "đồng ý",
+    "exampleEn": "I agree with you."
+  },
+  {
+    "id": "v-suggest",
+    "word": "suggest",
+    "pos": "v",
+    "meaningVi": "đề nghị",
+    "exampleEn": "I suggest a short break."
+  },
+  {
+    "id": "v-explain",
+    "word": "explain",
+    "pos": "v",
+    "meaningVi": "giải thích",
+    "exampleEn": "Can you explain this?"
+  },
+  {
+    "id": "v-remind",
+    "word": "remind",
+    "pos": "v",
+    "meaningVi": "nhắc",
+    "exampleEn": "Please remind me tomorrow."
+  },
+  {
+    "id": "v-prepare",
+    "word": "prepare",
+    "pos": "v",
+    "meaningVi": "chuẩn bị",
+    "exampleEn": "I prepare the slides."
+  },
+  {
+    "id": "v-improve",
+    "word": "improve",
+    "pos": "v",
+    "meaningVi": "cải thiện",
+    "exampleEn": "We want to improve quality."
+  },
+  {
+    "id": "v-increase",
+    "word": "increase",
+    "pos": "v",
+    "meaningVi": "tăng",
+    "exampleEn": "Sales increased last month."
+  },
+  {
+    "id": "v-decrease",
+    "word": "decrease",
+    "pos": "v",
+    "meaningVi": "giảm",
+    "exampleEn": "Costs decreased this year."
+  },
+  {
+    "id": "v-quality",
+    "word": "quality",
+    "pos": "n",
+    "meaningVi": "chất lượng",
+    "exampleEn": "The quality is good."
+  },
+  {
+    "id": "v-product",
+    "word": "product",
+    "pos": "n",
+    "meaningVi": "sản phẩm",
+    "exampleEn": "This product sells well."
+  },
+  {
+    "id": "v-supplier",
+    "word": "supplier",
+    "pos": "n",
+    "meaningVi": "nhà cung cấp",
+    "exampleEn": "The supplier is late."
+  },
+  {
+    "id": "v-warehouse",
+    "word": "warehouse",
+    "pos": "n",
+    "meaningVi": "nhà kho",
+    "exampleEn": "The warehouse is full."
+  },
+  {
+    "id": "v-shipment",
+    "word": "shipment",
+    "pos": "n",
+    "meaningVi": "lô hàng",
+    "exampleEn": "The shipment arrived."
+  },
+  {
+    "id": "v-stock",
+    "word": "stock",
+    "pos": "n",
+    "meaningVi": "hàng tồn kho",
+    "exampleEn": "We are out of stock."
+  },
+  {
+    "id": "v-branch",
+    "word": "branch",
+    "pos": "n",
+    "meaningVi": "chi nhánh",
+    "exampleEn": "Our branch is in Hue."
+  },
+  {
+    "id": "v-department",
+    "word": "department",
+    "pos": "n",
+    "meaningVi": "phòng ban",
+    "exampleEn": "She works in this department."
+  },
+  {
+    "id": "v-headquarters",
+    "word": "headquarters",
+    "pos": "n",
+    "meaningVi": "trụ sở",
+    "exampleEn": "The headquarters is in Hanoi."
+  },
+  {
+    "id": "v-policy",
+    "word": "policy",
+    "pos": "n",
+    "meaningVi": "chính sách",
+    "exampleEn": "Read the company policy."
+  },
+  {
+    "id": "v-benefit",
+    "word": "benefit",
+    "pos": "n",
+    "meaningVi": "phúc lợi",
+    "exampleEn": "The job has good benefits."
+  },
+  {
+    "id": "v-overtime",
+    "word": "overtime",
+    "pos": "n",
+    "meaningVi": "làm thêm giờ",
+    "exampleEn": "He worked overtime."
+  },
+  {
+    "id": "v-feedback",
+    "word": "feedback",
+    "pos": "n",
+    "meaningVi": "phản hồi",
+    "exampleEn": "I need your feedback today."
+  }
+]

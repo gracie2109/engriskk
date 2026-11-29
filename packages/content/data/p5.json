@@ -1,0 +1,522 @@
+[
+  {
+    "id": "p5-0",
+    "topic": "tobe",
+    "stem": "She ___ a project manager at our company.",
+    "options": [
+      "am",
+      "is",
+      "are",
+      "be"
+    ],
+    "answer": 1,
+    "explanation": "Chủ ngữ 'She' (ngôi thứ ba số ít) đi với 'is'."
+  },
+  {
+    "id": "p5-1",
+    "topic": "ps",
+    "stem": "I ___ to the office by bus every day.",
+    "options": [
+      "go",
+      "goes",
+      "going",
+      "went"
+    ],
+    "answer": 0,
+    "explanation": "Thói quen hằng ngày dùng hiện tại đơn; chủ ngữ 'I' giữ động từ nguyên mẫu."
+  },
+  {
+    "id": "p5-2",
+    "topic": "ps",
+    "stem": "He ___ not like early meetings.",
+    "options": [
+      "do",
+      "does",
+      "is",
+      "are"
+    ],
+    "answer": 1,
+    "explanation": "Phủ định hiện tại đơn với 'He' dùng 'does not'."
+  },
+  {
+    "id": "p5-3",
+    "topic": "pc",
+    "stem": "Look! The server ___ again.",
+    "options": [
+      "crashes",
+      "is crashing",
+      "crashed",
+      "has crash"
+    ],
+    "answer": 1,
+    "explanation": "'Look!' báo hiệu hành động đang xảy ra, dùng hiện tại tiếp diễn."
+  },
+  {
+    "id": "p5-4",
+    "topic": "past",
+    "stem": "We ___ the report yesterday afternoon.",
+    "options": [
+      "finish",
+      "finished",
+      "have finished",
+      "finishing"
+    ],
+    "answer": 1,
+    "explanation": "'yesterday' là mốc quá khứ xác định nên dùng quá khứ đơn."
+  },
+  {
+    "id": "p5-5",
+    "topic": "perfect",
+    "stem": "They ___ in this city since 2019.",
+    "options": [
+      "live",
+      "lived",
+      "have lived",
+      "are living"
+    ],
+    "answer": 2,
+    "explanation": "'since 2019' đi với hiện tại hoàn thành: have lived."
+  },
+  {
+    "id": "p5-6",
+    "topic": "future",
+    "stem": "The team ___ release the new feature next week. The plan is approved.",
+    "options": [
+      "is going to",
+      "going to",
+      "will to",
+      "goes to"
+    ],
+    "answer": 0,
+    "explanation": "Kế hoạch đã quyết định dùng 'be going to'; cần 'is'."
+  },
+  {
+    "id": "p5-7",
+    "topic": "modal",
+    "stem": "You ___ wear a helmet on the construction site. It is required.",
+    "options": [
+      "must",
+      "may",
+      "can",
+      "would"
+    ],
+    "answer": 0,
+    "explanation": "'must' diễn tả bắt buộc theo quy định."
+  },
+  {
+    "id": "p5-8",
+    "topic": "count",
+    "stem": "There isn't ___ coffee left in the kitchen.",
+    "options": [
+      "some",
+      "any",
+      "many",
+      "a few"
+    ],
+    "answer": 1,
+    "explanation": "Coffee là danh từ không đếm được; câu phủ định dùng 'any'."
+  },
+  {
+    "id": "p5-9",
+    "topic": "article",
+    "stem": "Could you send me ___ email you mentioned this morning?",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "answer": 2,
+    "explanation": "Email đã được nhắc đến cụ thể nên dùng 'the'."
+  },
+  {
+    "id": "p5-10",
+    "topic": "prep",
+    "stem": "The meeting starts ___ 9 a.m. ___ Monday.",
+    "options": [
+      "in / on",
+      "at / on",
+      "on / at",
+      "at / in"
+    ],
+    "answer": 1,
+    "explanation": "'at' + giờ, 'on' + thứ trong tuần."
+  },
+  {
+    "id": "p5-11",
+    "topic": "prep",
+    "stem": "She is interested ___ learning cloud computing.",
+    "options": [
+      "on",
+      "in",
+      "at",
+      "for"
+    ],
+    "answer": 1,
+    "explanation": "Cụm cố định: be interested in."
+  },
+  {
+    "id": "p5-12",
+    "topic": "comp",
+    "stem": "Our new laptop is ___ than the old one.",
+    "options": [
+      "fast",
+      "faster",
+      "fastest",
+      "more fast"
+    ],
+    "answer": 1,
+    "explanation": "'than' báo hiệu so sánh hơn; tính từ ngắn thêm -er."
+  },
+  {
+    "id": "p5-13",
+    "topic": "comp",
+    "stem": "This is the ___ restaurant in the neighborhood.",
+    "options": [
+      "good",
+      "better",
+      "best",
+      "most good"
+    ],
+    "answer": 2,
+    "explanation": "Có 'the' và phạm vi 'in the neighborhood' nên dùng so sánh nhất: best."
+  },
+  {
+    "id": "p5-14",
+    "topic": "ger",
+    "stem": "She enjoys ___ code in the evening.",
+    "options": [
+      "write",
+      "to write",
+      "writing",
+      "wrote"
+    ],
+    "answer": 2,
+    "explanation": "Sau 'enjoy' dùng V-ing."
+  },
+  {
+    "id": "p5-15",
+    "topic": "ger",
+    "stem": "We decided ___ the contract yesterday.",
+    "options": [
+      "sign",
+      "signing",
+      "to sign",
+      "signed"
+    ],
+    "answer": 2,
+    "explanation": "Sau 'decide' dùng to + động từ."
+  },
+  {
+    "id": "p5-16",
+    "topic": "passive",
+    "stem": "The report ___ by the finance team last week.",
+    "options": [
+      "wrote",
+      "was written",
+      "is written",
+      "has written"
+    ],
+    "answer": 1,
+    "explanation": "Báo cáo bị viết bởi bộ phận tài chính, quá khứ nên dùng 'was written'."
+  },
+  {
+    "id": "p5-17",
+    "topic": "passive",
+    "stem": "All invoices must ___ before the end of the month.",
+    "options": [
+      "pay",
+      "be paid",
+      "paying",
+      "paid"
+    ],
+    "answer": 1,
+    "explanation": "Sau 'must' dùng động từ nguyên mẫu; bị động là 'be paid'."
+  },
+  {
+    "id": "p5-18",
+    "topic": "wordform",
+    "stem": "We need a ___ solution to this problem.",
+    "options": [
+      "rely",
+      "reliable",
+      "reliably",
+      "reliability"
+    ],
+    "answer": 1,
+    "explanation": "Trước danh từ 'solution' cần tính từ: reliable."
+  },
+  {
+    "id": "p5-19",
+    "topic": "wordform",
+    "stem": "The manager spoke ___ about the new policy.",
+    "options": [
+      "clear",
+      "clearly",
+      "clearness",
+      "clarity"
+    ],
+    "answer": 1,
+    "explanation": "Bổ nghĩa cho động từ 'spoke' cần trạng từ: clearly."
+  },
+  {
+    "id": "p5-20",
+    "topic": "wordform",
+    "stem": "Her ___ to the team was very valuable.",
+    "options": [
+      "contribute",
+      "contributor",
+      "contribution",
+      "contributive"
+    ],
+    "answer": 2,
+    "explanation": "Sau tính từ sở hữu 'Her' cần danh từ; 'contribution to' là cụm hợp nghĩa."
+  },
+  {
+    "id": "p5-21",
+    "topic": "wordform",
+    "stem": "Please ___ the form carefully before submitting.",
+    "options": [
+      "complete",
+      "completion",
+      "completely",
+      "completed"
+    ],
+    "answer": 0,
+    "explanation": "Câu mệnh lệnh cần động từ nguyên mẫu: complete."
+  },
+  {
+    "id": "p5-22",
+    "topic": "conj",
+    "stem": "I will call you ___ I arrive at the airport.",
+    "options": [
+      "when",
+      "during",
+      "because of",
+      "despite"
+    ],
+    "answer": 0,
+    "explanation": "Cần liên từ nối hai mệnh đề: when."
+  },
+  {
+    "id": "p5-23",
+    "topic": "conj",
+    "stem": "___ it was raining, the event started on time.",
+    "options": [
+      "Because",
+      "Although",
+      "However",
+      "Despite"
+    ],
+    "answer": 1,
+    "explanation": "Hai vế đối lập, theo sau là mệnh đề: Although."
+  },
+  {
+    "id": "p5-24",
+    "topic": "conj",
+    "stem": "The event was cancelled ___ the bad weather.",
+    "options": [
+      "because",
+      "although",
+      "because of",
+      "so"
+    ],
+    "answer": 2,
+    "explanation": "Sau chỗ trống là cụm danh từ nên dùng 'because of'."
+  },
+  {
+    "id": "p5-25",
+    "topic": "rel",
+    "stem": "The engineer ___ designed this system is on leave.",
+    "options": [
+      "who",
+      "which",
+      "whose",
+      "where"
+    ],
+    "answer": 0,
+    "explanation": "Thay cho người làm chủ ngữ: who."
+  },
+  {
+    "id": "p5-26",
+    "topic": "rel",
+    "stem": "The laptop ___ I bought last month already has a problem.",
+    "options": [
+      "who",
+      "which",
+      "whose",
+      "where"
+    ],
+    "answer": 1,
+    "explanation": "Thay cho vật: which (hoặc that)."
+  },
+  {
+    "id": "p5-27",
+    "topic": "cond",
+    "stem": "If it ___ tomorrow, we will cancel the trip.",
+    "options": [
+      "rain",
+      "rains",
+      "will rain",
+      "rained"
+    ],
+    "answer": 1,
+    "explanation": "Điều kiện loại 1: if + hiện tại đơn, will + động từ."
+  },
+  {
+    "id": "p5-28",
+    "topic": "cond",
+    "stem": "If I ___ more time, I would learn another language.",
+    "options": [
+      "have",
+      "had",
+      "will have",
+      "would have"
+    ],
+    "answer": 1,
+    "explanation": "Điều kiện loại 2: if + quá khứ đơn, would + động từ."
+  },
+  {
+    "id": "p5-29",
+    "topic": "perfect",
+    "stem": "I ___ my keys. Can you help me look for them?",
+    "options": [
+      "lose",
+      "lost",
+      "have lost",
+      "am losing"
+    ],
+    "answer": 2,
+    "explanation": "Hành động quá khứ còn ảnh hưởng hiện tại: have lost."
+  },
+  {
+    "id": "p5-30",
+    "topic": "past",
+    "stem": "By the time we arrived, the meeting ___ already started.",
+    "options": [
+      "has",
+      "had",
+      "was",
+      "is"
+    ],
+    "answer": 1,
+    "explanation": "Hành động xảy ra trước một mốc quá khứ dùng quá khứ hoàn thành: had started."
+  },
+  {
+    "id": "p5-31",
+    "topic": "comp",
+    "stem": "The new software is ___ than the previous version.",
+    "options": [
+      "more efficient",
+      "most efficient",
+      "efficienter",
+      "efficient"
+    ],
+    "answer": 0,
+    "explanation": "Tính từ dài so sánh hơn: more + adj + than."
+  },
+  {
+    "id": "p5-32",
+    "topic": "conj",
+    "stem": "Neither the manager ___ the staff was informed.",
+    "options": [
+      "or",
+      "nor",
+      "and",
+      "but"
+    ],
+    "answer": 1,
+    "explanation": "Cặp liên từ: neither ... nor."
+  },
+  {
+    "id": "p5-33",
+    "topic": "perfect",
+    "stem": "She has worked here ___ five years.",
+    "options": [
+      "since",
+      "for",
+      "during",
+      "from"
+    ],
+    "answer": 1,
+    "explanation": "'for' + khoảng thời gian; 'since' + mốc thời gian."
+  },
+  {
+    "id": "p5-34",
+    "topic": "prep",
+    "stem": "Please submit the application ___ Friday at the latest.",
+    "options": [
+      "in",
+      "on",
+      "by",
+      "at"
+    ],
+    "answer": 2,
+    "explanation": "'by' nghĩa là chậm nhất vào lúc đó."
+  },
+  {
+    "id": "p5-35",
+    "topic": "prep",
+    "stem": "He apologized ___ being late.",
+    "options": [
+      "for",
+      "to",
+      "at",
+      "with"
+    ],
+    "answer": 0,
+    "explanation": "Cụm cố định: apologize for."
+  },
+  {
+    "id": "p5-36",
+    "topic": "ger",
+    "stem": "We are looking forward to ___ you at the conference.",
+    "options": [
+      "meet",
+      "meeting",
+      "met",
+      "have met"
+    ],
+    "answer": 1,
+    "explanation": "Sau 'look forward to' dùng V-ing."
+  },
+  {
+    "id": "p5-37",
+    "topic": "prep",
+    "stem": "The customer asked ___ a refund.",
+    "options": [
+      "for",
+      "to",
+      "at",
+      "of"
+    ],
+    "answer": 0,
+    "explanation": "Cụm cố định: ask for."
+  },
+  {
+    "id": "p5-38",
+    "topic": "tobe",
+    "stem": "There ___ three meetings scheduled for tomorrow.",
+    "options": [
+      "is",
+      "are",
+      "be",
+      "being"
+    ],
+    "answer": 1,
+    "explanation": "Chủ ngữ thật 'three meetings' là số nhiều nên dùng 'are'."
+  },
+  {
+    "id": "p5-39",
+    "topic": "ps",
+    "stem": "Each of the employees ___ a badge.",
+    "options": [
+      "have",
+      "has",
+      "are having",
+      "having"
+    ],
+    "answer": 1,
+    "explanation": "'Each of' đi với động từ số ít: has."
+  }
+]

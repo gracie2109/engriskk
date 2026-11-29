@@ -15,7 +15,9 @@
     "check:react": "bash scripts/check-react.sh",
     "check:pages": "bash scripts/check-pages.sh",
     "web": "npm -w @lt90/mobile run web",
-    "test:coverage": "vitest run --coverage"
+    "test:coverage": "vitest run --coverage",
+    "content:check": "tsx scripts/check-content.ts",
+    "content:extract": "node scripts/extract-content.mjs"
   },
   "devDependencies": {
     "@eslint/js": "^9.0.0",
@@ -24,6 +26,7 @@
     "prettier": "^3.0.0",
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.0.0",
-    "vitest": "^5.1.2"
+    "vitest": "^5.1.2",
+    "tsx": "^4.0.0"
   }
 }
