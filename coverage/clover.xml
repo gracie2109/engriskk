@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1795982888478" clover="3.2.0">
+  <project timestamp="1795982888478" name="All files">
+    <metrics statements="188" coveredstatements="187" conditionals="94" coveredconditionals="82" methods="55" coveredmethods="54" elements="337" coveredelements="323" complexity="0" loc="188" ncloc="188" packages="8" files="11" classes="11"/>
+    <package name="date">
+      <metrics statements="25" coveredstatements="25" conditionals="8" coveredconditionals="8" methods="9" coveredmethods="9"/>
+      <file name="ymd.ts" path="/home/claude/w/repo/packages/core/src/date/ymd.ts">
+        <metrics statements="25" coveredstatements="25" conditionals="8" coveredconditionals="8" methods="9" coveredmethods="9"/>
+        <line num="3" count="6" type="stmt"/>
+        <line num="4" count="23276" type="cond" truecount="1" falsecount="0"/>
+        <line num="5" count="7758" type="stmt"/>
+        <line num="8" count="6" type="stmt"/>
+        <line num="10" count="6" type="stmt"/>
+        <line num="11" count="3" type="stmt"/>
+        <line num="12" count="3" type="cond" truecount="2" falsecount="0"/>
+        <line num="13" count="2" type="stmt"/>
+        <line num="14" count="2" type="stmt"/>
+        <line num="15" count="2" type="cond" truecount="3" falsecount="0"/>
+        <line num="18" count="6" type="stmt"/>
+        <line num="19" count="7778" type="stmt"/>
+        <line num="20" count="7778" type="cond" truecount="2" falsecount="0"/>
+        <line num="21" count="7777" type="stmt"/>
+        <line num="24" count="6" type="stmt"/>
+        <line num="25" count="18" type="stmt"/>
+        <line num="26" count="18" type="stmt"/>
+        <line num="29" count="6" type="stmt"/>
+        <line num="30" count="7757" type="stmt"/>
+        <line num="31" count="7757" type="stmt"/>
+        <line num="32" count="7757" type="stmt"/>
+        <line num="36" count="9" type="stmt"/>
+        <line num="38" count="6" type="stmt"/>
+        <line num="39" count="1" type="stmt"/>
+        <line num="40" count="1" type="stmt"/>
+      </file>
+    </package>
+    <package name="dictation">
+      <metrics statements="31" coveredstatements="31" conditionals="14" coveredconditionals="13" methods="8" coveredmethods="8"/>
+      <file name="diff.ts" path="/home/claude/w/repo/packages/core/src/dictation/diff.ts">
+        <metrics statements="31" coveredstatements="31" conditionals="14" coveredconditionals="13" methods="8" coveredmethods="8"/>
+        <line num="3" count="2" type="stmt"/>
+        <line num="4" count="611" type="stmt"/>
+        <line num="13" count="2" type="stmt"/>
+        <line num="14" count="206" type="stmt"/>
+        <line num="15" count="206" type="stmt"/>
+        <line num="16" count="891" type="stmt"/>
+        <line num="17" count="5629" type="cond" truecount="1" falsecount="1"/>
+        <line num="18" count="206" type="stmt"/>
+        <line num="19" count="685" type="stmt"/>
+        <line num="20" count="2432" type="cond" truecount="2" falsecount="0"/>
+        <line num="23" count="206" type="stmt"/>
+        <line num="24" count="206" type="stmt"/>
+        <line num="25" count="206" type="stmt"/>
+        <line num="26" count="206" type="cond" truecount="2" falsecount="0"/>
+        <line num="27" count="707" type="cond" truecount="2" falsecount="0"/>
+        <line num="28" count="177" type="stmt"/>
+        <line num="29" count="177" type="stmt"/>
+        <line num="30" count="177" type="stmt"/>
+        <line num="31" count="530" type="cond" truecount="2" falsecount="0"/>
+        <line num="32" count="383" type="stmt"/>
+        <line num="34" count="147" type="stmt"/>
+        <line num="37" count="206" type="stmt"/>
+        <line num="38" count="413" type="stmt"/>
+        <line num="39" count="206" type="stmt"/>
+        <line num="42" count="2" type="stmt"/>
+        <line num="46" count="5" type="stmt"/>
+        <line num="47" count="5" type="stmt"/>
+        <line num="48" count="14" type="stmt"/>
+        <line num="49" count="5" type="cond" truecount="2" falsecount="0"/>
+        <line num="50" count="14" type="cond" truecount="2" falsecount="0"/>
+        <line num="51" count="5" type="stmt"/>
+      </file>
+    </package>
+    <package name="plan">
+      <metrics statements="11" coveredstatements="11" conditionals="6" coveredconditionals="6" methods="4" coveredmethods="4"/>
+      <file name="day.ts" path="/home/claude/w/repo/packages/core/src/plan/day.ts">
+        <metrics statements="11" coveredstatements="11" conditionals="6" coveredconditionals="6" methods="4" coveredmethods="4"/>
+        <line num="5" count="1" type="stmt"/>
+        <line num="8" count="1" type="stmt"/>
+        <line num="9" count="1" type="stmt"/>
+        <line num="12" count="1" type="stmt"/>
+        <line num="13" count="5" type="cond" truecount="2" falsecount="0"/>
+        <line num="14" count="4" type="stmt"/>
+        <line num="17" count="1" type="stmt"/>
+        <line num="18" count="3" type="cond" truecount="2" falsecount="0"/>
+        <line num="20" count="1" type="stmt"/>
+        <line num="21" count="2" type="cond" truecount="2" falsecount="0"/>
+        <line num="24" count="1" type="stmt"/>
+      </file>
+    </package>
+    <package name="quiz">
+      <metrics statements="45" coveredstatements="45" conditionals="8" coveredconditionals="8" methods="11" coveredmethods="11"/>
+      <file name="mock.ts" path="/home/claude/w/repo/packages/core/src/quiz/mock.ts">
+        <metrics statements="16" coveredstatements="16" conditionals="8" coveredconditionals="8" methods="4" coveredmethods="4"/>
+        <line num="5" count="1" type="stmt"/>
+        <line num="6" count="1" type="stmt"/>
+        <line num="9" count="1" type="stmt"/>
+        <line num="10" count="8" type="cond" truecount="2" falsecount="0"/>
+        <line num="11" count="4" type="stmt"/>
+        <line num="22" count="1" type="stmt"/>
+        <line num="23" count="1" type="stmt"/>
+        <line num="24" count="1" type="stmt"/>
+        <line num="25" count="1" type="stmt"/>
+        <line num="26" count="1" type="stmt"/>
+        <line num="27" count="2" type="stmt"/>
+        <line num="28" count="2" type="cond" truecount="2" falsecount="0"/>
+        <line num="29" count="2" type="cond" truecount="2" falsecount="0"/>
+        <line num="30" count="2" type="cond" truecount="2" falsecount="0"/>
+        <line num="31" count="1" type="stmt"/>
+        <line num="33" count="1" type="stmt"/>
+      </file>
+      <file name="question-bank.ts" path="/home/claude/w/repo/packages/core/src/quiz/question-bank.ts">
+        <metrics statements="17" coveredstatements="17" conditionals="0" coveredconditionals="0" methods="4" coveredmethods="4"/>
+        <line num="5" count="1" type="stmt"/>
+        <line num="6" count="1" type="stmt"/>
+        <line num="7" count="1" type="stmt"/>
+        <line num="8" count="75" type="stmt"/>
+        <line num="10" count="1" type="stmt"/>
+        <line num="11" count="40" type="stmt"/>
+        <line num="13" count="1" type="stmt"/>
+        <line num="14" count="15" type="stmt"/>
+        <line num="19" count="1" type="stmt"/>
+        <line num="20" count="4" type="stmt"/>
+        <line num="21" count="8" type="stmt"/>
+        <line num="24" count="1" type="stmt"/>
+        <line num="25" count="4" type="stmt"/>
+        <line num="26" count="12" type="stmt"/>
+        <line num="29" count="1" type="stmt"/>
+        <line num="32" count="1" type="stmt"/>
+        <line num="33" count="975" type="stmt"/>
+      </file>
+      <file name="shuffle.ts" path="/home/claude/w/repo/packages/core/src/quiz/shuffle.ts">
+        <metrics statements="12" coveredstatements="12" conditionals="0" coveredconditionals="0" methods="3" coveredmethods="3"/>
+        <line num="4" count="3" type="stmt"/>
+        <line num="5" count="18" type="stmt"/>
+        <line num="6" count="18" type="stmt"/>
+        <line num="7" count="220" type="stmt"/>
+        <line num="8" count="220" type="stmt"/>
+        <line num="9" count="220" type="stmt"/>
+        <line num="10" count="220" type="stmt"/>
+        <line num="12" count="18" type="stmt"/>
+        <line num="16" count="3" type="stmt"/>
+        <line num="20" count="1" type="stmt"/>
+        <line num="21" count="4" type="stmt"/>
+        <line num="24" count="1" type="stmt"/>
+      </file>
+    </package>
+    <package name="review">
+      <metrics statements="14" coveredstatements="13" conditionals="17" coveredconditionals="10" methods="7" coveredmethods="6"/>
+      <file name="wrong-srs.ts" path="/home/claude/w/repo/packages/core/src/review/wrong-srs.ts">
+        <metrics statements="14" coveredstatements="13" conditionals="17" coveredconditionals="10" methods="7" coveredmethods="6"/>
+        <line num="6" count="2" type="stmt"/>
+        <line num="9" count="2003" type="stmt"/>
+        <line num="16" count="2" type="stmt"/>
+        <line num="17" count="2609" type="cond" truecount="2" falsecount="0"/>
+        <line num="18" count="1296" type="stmt"/>
+        <line num="19" count="1296" type="cond" truecount="2" falsecount="0"/>
+        <line num="20" count="5" type="stmt"/>
+        <line num="22" count="1291" type="cond" truecount="1" falsecount="1"/>
+        <line num="25" count="7" type="stmt"/>
+        <line num="28" count="2" type="stmt"/>
+        <line num="33" count="2" type="stmt"/>
+        <line num="34" count="6" type="cond" truecount="3" falsecount="0"/>
+        <line num="35" count="0" type="cond" truecount="0" falsecount="6"/>
+        <line num="36" count="1" type="stmt"/>
+      </file>
+    </package>
+    <package name="speech">
+      <metrics statements="5" coveredstatements="5" conditionals="8" coveredconditionals="8" methods="1" coveredmethods="1"/>
+      <file name="speaker.ts" path="/home/claude/w/repo/packages/core/src/speech/speaker.ts">
+        <metrics statements="5" coveredstatements="5" conditionals="8" coveredconditionals="8" methods="1" coveredmethods="1"/>
+        <line num="4" count="1" type="stmt"/>
+        <line num="7" count="4" type="stmt"/>
+        <line num="8" count="4" type="cond" truecount="2" falsecount="0"/>
+        <line num="9" count="3" type="cond" truecount="4" falsecount="0"/>
+        <line num="10" count="4" type="cond" truecount="2" falsecount="0"/>
+      </file>
+    </package>
+    <package name="stats">
+      <metrics statements="29" coveredstatements="29" conditionals="19" coveredconditionals="15" methods="8" coveredmethods="8"/>
+      <file name="scoring.ts" path="/home/claude/w/repo/packages/core/src/stats/scoring.ts">
+        <metrics statements="14" coveredstatements="14" conditionals="13" coveredconditionals="10" methods="4" coveredmethods="4"/>
+        <line num="5" count="2" type="stmt"/>
+        <line num="6" count="108" type="stmt"/>
+        <line num="7" count="108" type="stmt"/>
+        <line num="10" count="2" type="stmt"/>
+        <line num="11" count="1" type="stmt"/>
+        <line num="12" count="1" type="stmt"/>
+        <line num="13" count="4" type="cond" truecount="2" falsecount="0"/>
+        <line num="14" count="4" type="cond" truecount="2" falsecount="0"/>
+        <line num="16" count="1" type="stmt"/>
+        <line num="19" count="2" type="cond" truecount="1" falsecount="0"/>
+        <line num="20" count="1" type="stmt"/>
+        <line num="21" count="4" type="cond" truecount="4" falsecount="0"/>
+        <line num="22" count="1" type="stmt"/>
+        <line num="23" count="1" type="cond" truecount="1" falsecount="3"/>
+      </file>
+      <file name="streak.ts" path="/home/claude/w/repo/packages/core/src/stats/streak.ts">
+        <metrics statements="15" coveredstatements="15" conditionals="6" coveredconditionals="5" methods="4" coveredmethods="4"/>
+        <line num="4" count="1" type="stmt"/>
+        <line num="12" count="1" type="stmt"/>
+        <line num="15" count="1" type="stmt"/>
+        <line num="16" count="4" type="stmt"/>
+        <line num="17" count="4" type="cond" truecount="2" falsecount="0"/>
+        <line num="18" count="4" type="stmt"/>
+        <line num="19" count="4" type="stmt"/>
+        <line num="20" count="5" type="stmt"/>
+        <line num="21" count="5" type="stmt"/>
+        <line num="23" count="4" type="stmt"/>
+        <line num="26" count="1" type="stmt"/>
+        <line num="27" count="1" type="stmt"/>
+        <line num="28" count="2" type="cond" truecount="2" falsecount="0"/>
+        <line num="29" count="1" type="stmt"/>
+        <line num="33" count="1" type="stmt"/>
+      </file>
+    </package>
+    <package name="vocab">
+      <metrics statements="28" coveredstatements="28" conditionals="14" coveredconditionals="14" methods="7" coveredmethods="7"/>
+      <file name="card-srs.ts" path="/home/claude/w/repo/packages/core/src/vocab/card-srs.ts">
+        <metrics statements="28" coveredstatements="28" conditionals="14" coveredconditionals="14" methods="7" coveredmethods="7"/>
+        <line num="6" count="2" type="stmt"/>
+        <line num="7" count="2" type="stmt"/>
+        <line num="8" count="2" type="stmt"/>
+        <line num="10" count="2" type="stmt"/>
+        <line num="12" count="2" type="stmt"/>
+        <line num="18" count="4206" type="cond" truecount="2" falsecount="0"/>
+        <line num="19" count="4206" type="stmt"/>
+        <line num="20" count="4206" type="cond" truecount="2" falsecount="0"/>
+        <line num="21" count="4206" type="cond" truecount="2" falsecount="0"/>
+        <line num="22" count="1068" type="stmt"/>
+        <line num="23" count="1068" type="stmt"/>
+        <line num="24" count="3138" type="cond" truecount="2" falsecount="0"/>
+        <line num="25" count="1070" type="stmt"/>
+        <line num="26" count="2068" type="cond" truecount="2" falsecount="0"/>
+        <line num="27" count="978" type="stmt"/>
+        <line num="29" count="1090" type="stmt"/>
+        <line num="30" count="1090" type="stmt"/>
+        <line num="32" count="4206" type="stmt"/>
+        <line num="33" count="4206" type="cond" truecount="2" falsecount="0"/>
+        <line num="37" count="2" type="stmt"/>
+        <line num="43" count="4" type="stmt"/>
+        <line num="44" count="120" type="stmt"/>
+        <line num="45" count="120" type="cond" truecount="2" falsecount="0"/>
+        <line num="47" count="22" type="stmt"/>
+        <line num="48" count="120" type="stmt"/>
+        <line num="49" count="4" type="stmt"/>
+        <line num="52" count="2" type="stmt"/>
+        <line num="53" count="2" type="stmt"/>
+      </file>
+    </package>
+  </project>
+</coverage>
